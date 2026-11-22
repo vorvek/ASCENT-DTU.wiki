@@ -17,6 +17,4 @@ Caster level: for a mage spell the wand uses your level in your first class that
 
 The spell rules: [[Wizard Spells|Wizard-Spells]].
 
-The Short Sword of Quickness is not a wand: it is a plain magic sword ([[Weapons]]).
-
 Where these numbers come from: [[Sources]].
