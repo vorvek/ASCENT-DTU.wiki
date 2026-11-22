@@ -93,13 +93,10 @@ Worn in the bow or crossbow place of the paper doll. The bonus is added to the a
 | Crossbow +3 | crossbow | +3 | F/-/-/- | 6000 |  |
 | Short Bow of Speed | bow | +2 | F/T/-/- | 4500 | Its name promises speed, but it has no other power. |
 
-Wands are on [[Wands]].
-
 ## Differs from the manual
 
-- The manual gives thieves daggers, short swords, long swords, scimitars, clubs, darts, throwing daggers and short bows. The game also gives thieves the Broad Sword and arrows.
+- The manual gives thieves daggers, short swords, long swords, scimitars, clubs, darts, throwing daggers and short bows. The game also gives thieves the Broad Sword.
 - The manual gives mages daggers and darts. The game also allows the Throwing Dagger.
 - The manual says the dagger is fast. In the game no melee weapon swings faster than 1.0 s.
-- The Warhammer does 3d10, more than any sword; the Warhammer +1 does 1d6+1.
 
 Where these numbers come from: [[Sources]].
