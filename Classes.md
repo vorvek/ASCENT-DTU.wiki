@@ -11,7 +11,7 @@ Four classes: fighter, thief, mage, cleric (the manual says priest). There is no
 | Mage | d4 | items marked M; no mage spell in body armor or with a shield | mage spells |
 | Cleric | d8 | items marked C | cleric spells, turn undead (key T) |
 
-Each item is marked for the classes that may use it (the F T M C columns of the item pages). You can pick up, carry and sell any item. In the inventory screen an item that none of your classes may use does not go onto the paper doll, into your hand or into a hot key box. There is no message.
+Each item is marked for the classes that may use it (the F/T/M/C columns of the item pages). You can pick up, carry and sell any item. In the inventory screen an item that none of your classes may use does not go onto the paper doll, into your hand or into a hot key box. There is no message.
 
 Mage spells in armor: a mage cannot cast a mage spell while wearing body armor or a shield ("You cannot cast a spell while wearing ..."). Rings, amulets, cloaks, boots, bracers, gloves and the girdle allow spells.
 

@@ -3,88 +3,88 @@
 The game shows no description of an item. This page says what each one does. A worn item works while you wear it and stops when you take it off.
 
 - AC bonus: how much the item lowers your armor class.
-- F T M C: the classes that may wear it ([[Classes]]).
+- F/T/M/C: the classes that may wear it ([[Classes]]).
 - Value: the base price in gold.
 
 ## Rings
 
-| Item | AC bonus | F T M C | Value | Effect |
+| Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|
-| Ring of Protection +2 | +2 | F T M C | 3000 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| Ring of Protection +1 | +1 | F T M C | 1500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| Ring of Protection +3 | +3 | F T M C | 4500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| Armoring | 0 | F T M C | 1000 | Does nothing. |
-| Ring of Coolness | 0 | F T M C | 1000 | Resist Fire while worn: fire damage halved. |
-| Ring of Feather Fall | 0 | F T M C | 1500 | Feather Fall while worn. |
-| Ring of Flying | 0 | F T M C | 3000 | Fly while worn. |
-| Ring of Free Action | 0 | F T M C | 2500 | Free Action while worn. |
-| Ring of Health | 0 | F T M C | 1500 | Constitution 18 while worn, also if yours is higher. |
-| Ring of Infravision | 0 | F T M C | 1000 | Infravision while worn, only for a human or half-elf. |
-| Ring of Jumping | 0 | F T M C | 1000 | Jump while worn. |
-| Ring of Magic Detection | 0 | F T M C | 1000 | Detect Magic while worn. |
-| Ring of Quickness | 0 | F T M C | 3000 | Haste while worn. |
-| Ring of Strength | 0 | F T M C | 1500 | Strength 18/00 while worn, also if yours is higher. |
-| Ring of Warmth | 0 | F T M C | 1000 | This is the Ring of Wizardry of the 1.3 readme. Doubles your mage spell slots of levels 1 to 3. The original 1.3 game doubles them again at each change of equipment and halves them once when you take it off; ASCENT corrects this and doubles them once. |
+| Ring of Protection +2 | +2 | F/T/M/C | 3000 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
+| Ring of Protection +1 | +1 | F/T/M/C | 1500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
+| Ring of Protection +3 | +3 | F/T/M/C | 4500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
+| Armoring | 0 | F/T/M/C | 1000 | Does nothing. |
+| Ring of Coolness | 0 | F/T/M/C | 1000 | Resist Fire while worn: fire damage halved. |
+| Ring of Feather Fall | 0 | F/T/M/C | 1500 | Feather Fall while worn. |
+| Ring of Flying | 0 | F/T/M/C | 3000 | Fly while worn. |
+| Ring of Free Action | 0 | F/T/M/C | 2500 | Free Action while worn. |
+| Ring of Health | 0 | F/T/M/C | 1500 | Constitution 18 while worn, also if yours is higher. |
+| Ring of Infravision | 0 | F/T/M/C | 1000 | Infravision while worn, only for a human or half-elf. |
+| Ring of Jumping | 0 | F/T/M/C | 1000 | Jump while worn. |
+| Ring of Magic Detection | 0 | F/T/M/C | 1000 | Detect Magic while worn. |
+| Ring of Quickness | 0 | F/T/M/C | 3000 | Haste while worn. |
+| Ring of Strength | 0 | F/T/M/C | 1500 | Strength 18/00 while worn, also if yours is higher. |
+| Ring of Warmth | 0 | F/T/M/C | 1000 | This is the Ring of Wizardry of the 1.3 readme. Doubles your mage spell slots of levels 1 to 3. The original 1.3 game doubles them again at each change of equipment and halves them once when you take it off; ASCENT corrects this and doubles them once. |
 
 You can wear two rings.
 
 ## Amulets
 
-| Item | AC bonus | F T M C | Value | Effect |
+| Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|
-| Amulet of Protection +1 | +1 | F T M C | 1500 | AC only. |
-| Amulet of Protection +2 | +2 | F T M C | 3000 | AC only. |
-| Amulet of Protection +3 | +3 | F T M C | 4500 | AC only. |
-| Amulet of Protection +4 | +4 | F T M C | 6000 | AC only. |
-| Amulet of Protection +5 | +5 | F T M C | 7500 | AC only. |
-| Amulet of Shield | 0 | F T M C | 1500 | Shield while worn: armor class at most 3, no damage from Magic Missile. Its own armor class value does not count. |
-| Spider Amulet | 0 | F T M C | - | Quest item. No other effect. |
+| Amulet of Protection +1 | +1 | F/T/M/C | 1500 | AC only. |
+| Amulet of Protection +2 | +2 | F/T/M/C | 3000 | AC only. |
+| Amulet of Protection +3 | +3 | F/T/M/C | 4500 | AC only. |
+| Amulet of Protection +4 | +4 | F/T/M/C | 6000 | AC only. |
+| Amulet of Protection +5 | +5 | F/T/M/C | 7500 | AC only. |
+| Amulet of Shield | 0 | F/T/M/C | 1500 | Shield while worn: armor class at most 3, no damage from Magic Missile. Its own armor class value does not count. |
+| Spider Amulet | 0 | F/T/M/C | - | Quest item. No other effect. |
 
 ## Cloaks
 
-| Item | AC bonus | F T M C | Value | Effect |
+| Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|
-| Cloak of Elvenkind | 0 | F T M C | 1500 | Hide In Shadows 95% while worn. |
-| Chameleon Cloak | 0 | F T M C | 1500 | Improved Invisibility while worn. |
-| Cloak of Elvenkind | 0 | F T M C | 1500 | This is the Cloak of Lathandar of the 1.3 readme (it repeats the name Cloak of Elvenkind). Worn: key T turns undead as a cleric of level 7, for any class. USE: Continual Light around you. |
-| Elven Cloak | +1 | F T M C | 1500 | Invisibility while worn. It ends when you attack and comes back at the next change of equipment. |
-| Cloak of Protection +1 | +1 | F T M C | 1500 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
-| Cloak of Protection +2 | +2 | F T M C | 3000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
-| Cloak of Protection +3 | +3 | F T M C | 4500 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
-| Cloak | 0 | F T M C | 1 | A plain cloak. No effect. |
+| Cloak of Elvenkind | 0 | F/T/M/C | 1500 | Hide In Shadows 95% while worn. |
+| Chameleon Cloak | 0 | F/T/M/C | 1500 | Improved Invisibility while worn. |
+| Cloak of Elvenkind | 0 | F/T/M/C | 1500 | This is the Cloak of Lathandar of the 1.3 readme (it repeats the name Cloak of Elvenkind). Worn: key T turns undead as a cleric of level 7, for any class. USE: Continual Light around you. |
+| Elven Cloak | +1 | F/T/M/C | 1500 | Invisibility while worn. It ends when you attack and comes back at the next change of equipment. |
+| Cloak of Protection +1 | +1 | F/T/M/C | 1500 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
+| Cloak of Protection +2 | +2 | F/T/M/C | 3000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
+| Cloak of Protection +3 | +3 | F/T/M/C | 4500 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
+| Cloak | 0 | F/T/M/C | 1 | A plain cloak. No effect. |
 
 ## Boots
 
-| Item | AC bonus | F T M C | Value | Effect |
+| Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|
-| Winged Boots | 0 | F T M C | 3000 | Fly while worn. |
-| Boots of Feather Falling | 0 | F T M C | 1500 | Feather Fall while worn. |
-| Boots of Levitation | 0 | F T M C | 2000 | Levitate while worn. You cannot cast spells while you levitate. |
-| Boots of Speed | 0 | F T M C | 3000 | Haste while worn. |
+| Winged Boots | 0 | F/T/M/C | 3000 | Fly while worn. |
+| Boots of Feather Falling | 0 | F/T/M/C | 1500 | Feather Fall while worn. |
+| Boots of Levitation | 0 | F/T/M/C | 2000 | Levitate while worn. You cannot cast spells while you levitate. |
+| Boots of Speed | 0 | F/T/M/C | 3000 | Haste while worn. |
 
 ## Gauntlets and gloves
 
-| Item | AC bonus | F T M C | Value | Effect |
+| Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|
-| Gloves of Dexterity | +1 | F T M C | 1500 | Dexterity +4 (Dexterity 6 or less), +2 (7 to 13) or +1 (14 to 19). Open Locks +10% for a thief; for any other class Open Locks becomes 37%. |
-| Glim-Gauntlet | +1 | F T M C | 1500 | Detect Magic while worn. It gives no light. |
-| Gauntlets of Ogre Power | +1 | F T - C | 1500 | Strength 18/00 while worn. |
+| Gloves of Dexterity | +1 | F/T/M/C | 1500 | Dexterity +4 (Dexterity 6 or less), +2 (7 to 13) or +1 (14 to 19). Open Locks +10% for a thief; for any other class Open Locks becomes 37%. |
+| Glim-Gauntlet | +1 | F/T/M/C | 1500 | Detect Magic while worn. It gives no light. |
+| Gauntlets of Ogre Power | +1 | F/T/-/C | 1500 | Strength 18/00 while worn. |
 
 ## Bracers
 
-| Item | AC bonus | F T M C | Value | Effect |
+| Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|
-| Bracers of Defense AC8 | +2 | F T M C | 500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| Bracers of Defense AC6 | +4 | F T M C | 1500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| Bracers of Defense AC4 | +6 | F T M C | 2500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| Bracers of Defense AC2 | +8 | F T M C | 500 | Worn in the armor place, so not with body armor. They count as magic armor. |
+| Bracers of Defense AC8 | +2 | F/T/M/C | 500 | Worn in the armor place, so not with body armor. They count as magic armor. |
+| Bracers of Defense AC6 | +4 | F/T/M/C | 1500 | Worn in the armor place, so not with body armor. They count as magic armor. |
+| Bracers of Defense AC4 | +6 | F/T/M/C | 2500 | Worn in the armor place, so not with body armor. They count as magic armor. |
+| Bracers of Defense AC2 | +8 | F/T/M/C | 500 | Worn in the armor place, so not with body armor. They count as magic armor. |
 
 ## Girdles
 
-| Item | AC bonus | F T M C | Value | Effect |
+| Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|
-| Girdle of Hill Giant Strength | 0 | F T - C | 2500 | Strength 19 while worn. |
-| Belt | 0 | F T M C | 1 | A plain belt. No effect. |
+| Girdle of Hill Giant Strength | 0 | F/T/-/C | 2500 | Strength 19 while worn. |
+| Belt | 0 | F/T/M/C | 1 | A plain belt. No effect. |
 
 ## Weapons with powers
 

@@ -2,7 +2,7 @@
 
 Mage spells (the manual says wizard). Each row has all the rules of one spell. "Level" in a row means your mage level.
 
-- Cast: the cast time in game seconds (the AD&D casting time: one second for each segment, 60 for a round, 600 for a turn). The executable sets it for each spell; the cast_time values of the spell table are not used. A hit on you while you cast stops the spell, and the slot is lost. A scroll or a wand casts at once.
+- Cast: the cast time in game seconds (the AD&D casting time: one second for each segment, 60 for a round, 600 for a turn). The game sets it for each spell; the cast times of the spell table files are not used. A hit on you while you cast stops the spell, and the slot is lost. A scroll or a wand casts at once.
 - Range: "You" means the spell acts on you. The other spells fire missiles that fly 50 ft per second until they hit something, for 30 seconds (1500 ft) unless the row says less. The spell acts on what the missile hits.
 - Save: the target's saving throw against spells ([[Classes]]). Half: half damage. Negates: no effect.
 - Damage to creatures is reduced by their immunities, and damage to you by Resist Fire, Flame Walk and Protection From Fire.

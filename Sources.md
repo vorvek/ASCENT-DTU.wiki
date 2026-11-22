@@ -18,7 +18,7 @@ Where the numbers of these pages come from. The pages are written by the script 
 
 ## The tables of all levels
 
-The item and spell lines of the level tables were compared with `YPINN.BIN`: names, dice, bonuses, values, classes, spell levels, ranges, radii, durations, types and the rule flags. 31 tables are levels of the mission list `DTU.MSN`; all of them agree. The mission levels `madlands`, `playgrnd` have no table of their own in the unpacked files.
+The item and spell lines of the level tables were compared with `YPINN.BIN`: names, dice, bonuses, values, classes, spell levels, ranges, radii, durations, types and the rule flags. 31 tables are levels of the mission list `DTU.MSN`; all of them agree. The mission levels `playgrnd`, `madlands` have no table of their own in the unpacked files.
 
 The tables `BASE.BIN`, `BAT1.BIN`, `CLAN.BIN`, `CLAN4.BIN`, `DEMO.BIN`, `DROW.BIN`, `MINES1.BIN`, `MOIN1.BIN`, `MULHOR.BIN`, `NETHER.BIN`, `PORTAL.BIN`, `PRISON1.BIN`, `SPIDER.BIN`, `THIEF.BIN`, `TRAIN1.BIN` are not levels of the mission. Of these, `BASE.BIN`, `DEMO.BIN`, `MINES1.BIN`, `MOIN1.BIN`, `PRISON1.BIN`, `SPIDER.BIN`, `TRAIN1.BIN` differ from `YPINN.BIN` (older dialects of the table, docs/formats/tbl.md); the pages do not use them.
 

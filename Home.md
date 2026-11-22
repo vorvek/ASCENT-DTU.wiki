@@ -2,7 +2,7 @@
 
 These pages describe the rules of Descent to Undermountain 1.3 as the game really plays. The manual is often wrong about them, and the game shows no description of a magic item. The numbers come from the game data and from the code of the game, read for the ASCENT source port.
 
-ASCENT plays by these rules. Where the original 1.3 game has a defect that ASCENT corrects, the page says so in one line. Start ASCENT with `-origcombat` (and `-origchar` for THAC0) to play with the original behavior.
+ASCENT plays by these rules. Where the original 1.3 game has a defect that ASCENT corrects, the page says so in one line. Start ASCENT with the options of the [[Sources]] page (`-origcombat`, `-origchar`, `-origobj`) to play with the original behavior.
 
 ## Pages
 
