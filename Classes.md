@@ -52,7 +52,7 @@ Experience for each level. With two classes each point you gain is halved (at le
 
 ## Hit points
 
-At each new level you roll one hit die, from half the die to the full die, or you get a fixed number. The Constitution adjustment is added at every level, also to the fixed number. With two classes the sum of the new levels is halved.
+At each new level you roll one hit die, from half the die to the full die, or you get a fixed number. The Constitution adjustment is added at every level, also to the fixed number. With two classes the sum of the new levels is halved. The new hit points raise your maximum and your current hit points. The original 1.3 game raises the maximum only, so you start the new level with almost the same hit points; ASCENT corrects this.
 
 | Class | Hit die (level 1) | Levels with a die: hit points | Fixed |
 |---|---|---|---|
@@ -215,10 +215,12 @@ Skill points: Mirt, at the Yawning Portal, gives a thief 20 skill points for eac
 | Gauntlets | Find/Remove Traps and Open Locks 0 |
 | Lockpicks in the lockpick place (thief only) | Open Locks: Lockpicks +5, Apprentice +10, Journeyman +15, Master +20 |
 | Gloves of Dexterity | Open Locks +10 (thief); 37 for others |
-| Cloak of Elvenkind (the first one) | Hide In Shadows 95 |
+| Cloak of Elvenkind | Hide In Shadows 95 |
 | Invisible (spell, potion, cloak) | Open Locks -15 |
 | Spider Climb, Levitate | Climb Walls 100 |
-| Sword of W'hin in the hand | Find/Remove Traps 95 |
+| Sword of W'hin in the hand | Find/Remove Traps 95, Climb Walls 95 |
+| Find Traps (spell) | Find/Remove Traps 100 for the rolls |
+| A magic trap (one that makes a creature or a thing) | Find/Remove Traps counts half |
 
 - Open Locks (key O): one try for each lock and thief level. A lock with strong magic cannot be picked ("Strong magic prevents you from picking this lock.").
 - Find/Remove Traps (key F): search mode, movement at a third of the speed. One find roll for each trap and level; then you choose to remove it. A failed removal on d100 >= 96 sets the trap off.
@@ -228,7 +230,7 @@ Skill points: Mirt, at the Yawning Portal, gives a thief 20 skill points for eac
 
 ## Turn undead
 
-Key T. A cleric turns at the cleric level; anyone who wears the Cloak of Lathandar turns as a cleric of level 7. One d20 counts for all undead in sight, and at most 2 to 12 are destroyed. A number: the d20 must reach it. T: turned. D: destroyed. -: no effect (you can try again later).
+Key T. A cleric turns at the cleric level; anyone who wears the Cloak of Lathander turns as a cleric of level 7. One d20 counts for all undead in sight. Each use turns or destroys at most 2 to 12 of them (each number from 2 to 12 is equally likely), the weakest kinds first. Half a second must pass between two uses. A number: the d20 must reach it. T: turned. D: destroyed. -: no effect (you can try again later). In the original 1.3 game a T makes every later undead of the same use turn, and the first undead after the 2 to 12 can never be tried again; ASCENT corrects both.
 
 | Undead | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -248,11 +250,16 @@ Levels above 14 count as 14.
 
 Key R at a rest place (the turning ankh): hit points to the maximum and all spell slots full. The place works again after 5 minutes.
 
-Potion of Toughening, system shock roll by Constitution 1 to 19: 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 88, 90, 95, 97, 99, 99 percent.
+## System shock
+
+Only the Potion of Toughening asks for a system shock roll ([[Potions]]). The chance to live, by Constitution 1 to 19: 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 88, 90, 95, 97, 99, 99 percent.
+
+## Difficulty
+
+The game has one difficulty. The difficulty menu of 1.3 has no choices and sets the middle difficulty of the engine, which sets the morale of the creatures, the speed of their missiles and the distance at which they notice you.
 
 ## Differs from the manual
 
-- The manual says a priest gets every spell of a new spell level. In the game clerics find their spells as items, like mages.
 - The manual shows the fixed hit points one level earlier (fighter and cleric from level 10).
 - The manual gives racial save bonuses. The game has none.
 

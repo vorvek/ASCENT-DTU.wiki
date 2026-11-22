@@ -8,122 +8,151 @@ The game shows no description of an item. This page says what each one does. A w
 
 ## Rings
 
-| Item | AC bonus | F/T/M/C | Value | Effect |
-|---|---|---|---|---|
-| Ring of Protection +2 | +2 | F/T/M/C | 3000 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| Ring of Protection +1 | +1 | F/T/M/C | 1500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| Ring of Protection +3 | +3 | F/T/M/C | 4500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| Armoring | 0 | F/T/M/C | 1000 | Does nothing. |
-| Ring of Coolness | 0 | F/T/M/C | 1000 | Resist Fire while worn: fire damage halved. |
-| Ring of Feather Fall | 0 | F/T/M/C | 1500 | Feather Fall while worn. |
-| Ring of Flying | 0 | F/T/M/C | 3000 | Fly while worn. |
-| Ring of Free Action | 0 | F/T/M/C | 2500 | Free Action while worn. |
-| Ring of Health | 0 | F/T/M/C | 1500 | Constitution 18 while worn, also if yours is higher. |
-| Ring of Infravision | 0 | F/T/M/C | 1000 | Infravision while worn, only for a human or half-elf. |
-| Ring of Jumping | 0 | F/T/M/C | 1000 | Jump while worn. |
-| Ring of Magic Detection | 0 | F/T/M/C | 1000 | Detect Magic while worn. |
-| Ring of Quickness | 0 | F/T/M/C | 3000 | Haste while worn. |
-| Ring of Strength | 0 | F/T/M/C | 1500 | Strength 18/00 while worn, also if yours is higher. |
-| Ring of Warmth | 0 | F/T/M/C | 1000 | This is the Ring of Wizardry of the 1.3 readme. Doubles your mage spell slots of levels 1 to 3. The original 1.3 game doubles them again at each change of equipment and halves them once when you take it off; ASCENT corrects this and doubles them once. |
+|   | Item | AC bonus | F/T/M/C | Value | Effect |
+|---|---|---|---|---|---|
+| <img src="icons/icon-138.png" alt="Ring of Protection +2"> | Ring of Protection +2 | +2 | F/T/M/C | 3000 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
+| <img src="icons/icon-138.png" alt="Ring of Protection +1"> | Ring of Protection +1 | +1 | F/T/M/C | 1500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
+| <img src="icons/icon-138.png" alt="Ring of Protection +3"> | Ring of Protection +3 | +3 | F/T/M/C | 4500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
+| <img src="icons/icon-138.png" alt="Ring of Armoring"> | Ring of Armoring | 0 | F/T/M/C | 10000 | For a mage (also of two classes): the spells Armor, Shield and Magical Vestment on you give an armor class 1 better than their limit (Armor 5, Shield 2). No effect for other classes or without these spells. The original 1.3 game calls it "Armoring"; ASCENT corrects the name. |
+| <img src="icons/icon-138.png" alt="Ring of Coolness"> | Ring of Coolness | 0 | F/T/M/C | 1000 | Resist Fire while worn: fire damage halved. |
+| <img src="icons/icon-138.png" alt="Ring of Feather Fall"> | Ring of Feather Fall | 0 | F/T/M/C | 1500 | Feather Fall while worn. |
+| <img src="icons/icon-138.png" alt="Ring of Flying"> | Ring of Flying | 0 | F/T/M/C | 8000 | Fly while worn. |
+| <img src="icons/icon-138.png" alt="Ring of Free Action"> | Ring of Free Action | 0 | F/T/M/C | 2500 | Free Action while worn. |
+| <img src="icons/icon-138.png" alt="Ring of Health"> | Ring of Health | 0 | F/T/M/C | 1500 | Constitution 18 while worn, also if yours is higher. |
+| <img src="icons/icon-138.png" alt="Ring of Infravision"> | Ring of Infravision | 0 | F/T/M/C | 1000 | Infravision while worn (key N). It is of use only to a human: every other race, the half-elf too, has infravision already. |
+| <img src="icons/icon-138.png" alt="Ring of Jumping"> | Ring of Jumping | 0 | F/T/M/C | 1000 | Jump while worn. |
+| <img src="icons/icon-138.png" alt="Ring of Magic Detection"> | Ring of Magic Detection | 0 | F/T/M/C | 1000 | Detect Magic while worn. |
+| <img src="icons/icon-138.png" alt="Ring of Quickness"> | Ring of Quickness | 0 | F/T/M/C | 3000 | Haste while worn. |
+| <img src="icons/icon-138.png" alt="Ring of Strength"> | Ring of Strength | 0 | F/T/M/C | 1500 | Strength 18/00 while worn, also if yours is higher. |
+| <img src="icons/icon-138.png" alt="Ring of Wizardry"> | Ring of Wizardry | 0 | -/-/M/- | 32000 | Doubles your mage spell slots of levels 1 to 3. The original 1.3 game doubles them again at each change of equipment and halves them once when you take it off; ASCENT corrects this and doubles them once. |
 
 You can wear two rings.
 
 ## Amulets
 
-| Item | AC bonus | F/T/M/C | Value | Effect |
-|---|---|---|---|---|
-| Amulet of Protection +1 | +1 | F/T/M/C | 1500 | AC only. |
-| Amulet of Protection +2 | +2 | F/T/M/C | 3000 | AC only. |
-| Amulet of Protection +3 | +3 | F/T/M/C | 4500 | AC only. |
-| Amulet of Protection +4 | +4 | F/T/M/C | 6000 | AC only. |
-| Amulet of Protection +5 | +5 | F/T/M/C | 7500 | AC only. |
-| Amulet of Shield | 0 | F/T/M/C | 1500 | Shield while worn: armor class at most 3, no damage from Magic Missile. Its own armor class value does not count. |
-| Spider Amulet | 0 | F/T/M/C | - | Quest item. No other effect. |
+|   | Item | AC bonus | F/T/M/C | Value | Effect |
+|---|---|---|---|---|---|
+| <img src="icons/icon-148.png" alt="Amulet of Protection +1"> | Amulet of Protection +1 | +1 | F/T/M/C | 1500 | AC only. |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +2"> | Amulet of Protection +2 | +2 | F/T/M/C | 3000 | AC only. |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +3"> | Amulet of Protection +3 | +3 | F/T/M/C | 4500 | AC only. |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +4"> | Amulet of Protection +4 | +4 | F/T/M/C | 6000 | AC only. |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +5"> | Amulet of Protection +5 | +5 | F/T/M/C | 7500 | AC only. |
+| <img src="icons/icon-148.png" alt="Amulet of Shield"> | Amulet of Shield | 0 | F/T/M/C | 1500 | Shield while worn: armor class at most 3, no damage from Magic Missile. Its own armor class value does not count. |
+| <img src="icons/icon-149.png" alt="Spider Amulet"> | Spider Amulet | 0 | F/T/M/C | - | Quest item. No other effect. |
 
 ## Cloaks
 
-| Item | AC bonus | F/T/M/C | Value | Effect |
-|---|---|---|---|---|
-| Cloak of Elvenkind | 0 | F/T/M/C | 1500 | Hide In Shadows 95% while worn. |
-| Chameleon Cloak | 0 | F/T/M/C | 1500 | Improved Invisibility while worn. |
-| Cloak of Elvenkind | 0 | F/T/M/C | 1500 | This is the Cloak of Lathandar of the 1.3 readme (it repeats the name Cloak of Elvenkind). Worn: key T turns undead as a cleric of level 7, for any class. USE: Continual Light around you. |
-| Elven Cloak | +1 | F/T/M/C | 1500 | Invisibility while worn. It ends when you attack and comes back at the next change of equipment. |
-| Cloak of Protection +1 | +1 | F/T/M/C | 1500 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
-| Cloak of Protection +2 | +2 | F/T/M/C | 3000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
-| Cloak of Protection +3 | +3 | F/T/M/C | 4500 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
-| Cloak | 0 | F/T/M/C | 1 | A plain cloak. No effect. |
+|   | Item | AC bonus | F/T/M/C | Value | Effect |
+|---|---|---|---|---|---|
+| <img src="icons/icon-151.png" alt="Cloak of Elvenkind"> | Cloak of Elvenkind | 0 | F/T/M/C | 6000 | Hide In Shadows 95% while worn. |
+| <img src="icons/icon-151.png" alt="Chameleon Cloak"> | Chameleon Cloak | 0 | F/T/M/C | 4500 | Improved Invisibility while worn. |
+| <img src="icons/icon-151.png" alt="Cloak of Lathander"> | Cloak of Lathander | 0 | F/T/M/C | 17500 | Worn: key T turns undead as a cleric of level 7, for any class. USE: Continual Light around you. The original 1.3 game calls it "Cloak of Lathandar"; ASCENT corrects the name. |
+| <img src="icons/icon-151.png" alt="Elven Cloak"> | Elven Cloak | +1 | F/T/M/C | 6000 | Invisibility while worn. It ends when you attack and comes back at the next change of equipment. |
+| <img src="icons/icon-151.png" alt="Cloak of Protection +1"> | Cloak of Protection +1 | +1 | F/T/M/C | 10000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
+| <img src="icons/icon-151.png" alt="Cloak of Protection +2"> | Cloak of Protection +2 | +2 | F/T/M/C | 20000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
+| <img src="icons/icon-151.png" alt="Cloak of Protection +3"> | Cloak of Protection +3 | +3 | F/T/M/C | 30000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
+| <img src="icons/icon-150.png" alt="Cloak"> | Cloak | 0 | F/T/M/C | 1 | A plain cloak. No effect. |
 
 ## Boots
 
-| Item | AC bonus | F/T/M/C | Value | Effect |
-|---|---|---|---|---|
-| Winged Boots | 0 | F/T/M/C | 3000 | Fly while worn. |
-| Boots of Feather Falling | 0 | F/T/M/C | 1500 | Feather Fall while worn. |
-| Boots of Levitation | 0 | F/T/M/C | 2000 | Levitate while worn. You cannot cast spells while you levitate. |
-| Boots of Speed | 0 | F/T/M/C | 3000 | Haste while worn. |
+|   | Item | AC bonus | F/T/M/C | Value | Effect |
+|---|---|---|---|---|---|
+| <img src="icons/icon-157.png" alt="Winged Boots"> | Winged Boots | 0 | F/T/M/C | 20000 | Fly while worn. |
+| <img src="icons/icon-157.png" alt="Boots of Feather Falling"> | Boots of Feather Falling | 0 | F/T/M/C | 7000 | Feather Fall while worn. |
+| <img src="icons/icon-157.png" alt="Boots of Levitation"> | Boots of Levitation | 0 | F/T/M/C | 15000 | Levitate while worn. You cannot cast spells while you levitate. |
+| <img src="icons/icon-157.png" alt="Boots of Speed"> | Boots of Speed | 0 | F/T/M/C | 20000 | Haste while worn. |
 
 ## Gauntlets and gloves
 
-| Item | AC bonus | F/T/M/C | Value | Effect |
-|---|---|---|---|---|
-| Gloves of Dexterity | +1 | F/T/M/C | 1500 | Dexterity +4 (Dexterity 6 or less), +2 (7 to 13) or +1 (14 to 19). Open Locks +10% for a thief; for any other class Open Locks becomes 37%. |
-| Glim-Gauntlet | +1 | F/T/M/C | 1500 | Detect Magic while worn. It gives no light. |
-| Gauntlets of Ogre Power | +1 | F/T/-/C | 1500 | Strength 18/00 while worn. |
+|   | Item | AC bonus | F/T/M/C | Value | Effect |
+|---|---|---|---|---|---|
+| <img src="icons/icon-198.png" alt="Gauntlets of Dexterity"> | Gauntlets of Dexterity | +1 | F/T/M/C | 10000 | Dexterity +4 (Dexterity 6 or less), +2 (7 to 13) or +1 (14 to 19). Open Locks +10% for a thief; for any other class Open Locks becomes 37%. |
+| <img src="icons/icon-160.png" alt="Glim-Gauntlet"> | Glim-Gauntlet | +1 | F/T/M/C | 1500 | Detect Magic while worn. It gives no light. |
+| <img src="icons/icon-159.png" alt="Gauntlets of Ogre Power"> | Gauntlets of Ogre Power | +1 | F/T/-/C | 10000 | Strength 18/00 while worn. |
 
 ## Bracers
 
-| Item | AC bonus | F/T/M/C | Value | Effect |
-|---|---|---|---|---|
-| Bracers of Defense AC8 | +2 | F/T/M/C | 500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| Bracers of Defense AC6 | +4 | F/T/M/C | 1500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| Bracers of Defense AC4 | +6 | F/T/M/C | 2500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| Bracers of Defense AC2 | +8 | F/T/M/C | 500 | Worn in the armor place, so not with body armor. They count as magic armor. |
+|   | Item | AC bonus | F/T/M/C | Value | Effect |
+|---|---|---|---|---|---|
+| <img src="icons/icon-152.png" alt="Bracers of Defense AC8"> | Bracers of Defense AC8 | +2 | F/T/M/C | 500 | Worn in the armor place, so not with body armor. They count as magic armor. |
+| <img src="icons/icon-152.png" alt="Bracers of Defense AC6"> | Bracers of Defense AC6 | +4 | F/T/M/C | 1500 | Worn in the armor place, so not with body armor. They count as magic armor. |
+| <img src="icons/icon-152.png" alt="Bracers of Defense AC4"> | Bracers of Defense AC4 | +6 | F/T/M/C | 2500 | Worn in the armor place, so not with body armor. They count as magic armor. |
+| <img src="icons/icon-152.png" alt="Bracers of Defense AC2"> | Bracers of Defense AC2 | +8 | F/T/M/C | 4000 | Worn in the armor place, so not with body armor. They count as magic armor. |
 
 ## Girdles
 
-| Item | AC bonus | F/T/M/C | Value | Effect |
-|---|---|---|---|---|
-| Girdle of Hill Giant Strength | 0 | F/T/-/C | 2500 | Strength 19 while worn. |
-| Belt | 0 | F/T/M/C | 1 | A plain belt. No effect. |
+|   | Item | AC bonus | F/T/M/C | Value | Effect |
+|---|---|---|---|---|---|
+| <img src="icons/icon-155.png" alt="Girdle of Hill Giant Strength"> | Girdle of Hill Giant Strength | 0 | F/T/-/C | 20000 | Strength 19 while worn. |
+| <img src="icons/icon-153.png" alt="Belt"> | Belt | 0 | F/T/M/C | 1 | A plain belt. No effect. |
 
 ## Weapons with powers
 
 Damage and classes: [[Weapons]].
 
-| Weapon | Power |
-|---|---|
-| Sword of W'hin | In the hand: Chill Touch, Resist Fire, Feather Fall, Free Action, Jump, Detect Magic, Haste, Improved Invisibility and (human or half-elf) Infravision with no end, and Find/Remove Traps 95%. |
-| Short Sword of Quickness | Its name promises speed, but it has no other power. |
-| Mace of Disruption | Against undead: double damage on d100 <= 5 x (level of the undead - 4); otherwise the undead is destroyed. |
-| Flame Tongue | +2 to hit and +2 fire damage against a regenerating target, +4 and +4 against undead. |
-| Dagger of Impaling | A backstab with a hit roll of 19 or 20 does +3 to 6 damage. |
-| Short Bow of Speed | A bow with +2 to hit and damage. Its name promises speed, but it has no other power. |
+|   | Weapon | Power |
+|---|---|---|
+| <img src="icons/icon-41.png" alt="Drowslayer"> | Drowslayer | In the hand, a quest script runs when you use it, attack with it, try to drop it or go to another level. It can refuse to be dropped: on d18 above your Intelligence or d7 above your first class level. USE, for a Lawful Good character: Continual Light around you, Free Action and Protection From Evil, unless the quest has stopped it. |
+| <img src="icons/icon-18.png" alt="Sword of W&#x27;hin"> | Sword of W'hin | In the hand: Chill Touch, Resist Fire, Feather Fall, Free Action, Jump, Detect Magic, Haste, Improved Invisibility and Infravision with no end, and Find/Remove Traps and Climb Walls 95%. |
+| <img src="icons/icon-52.png" alt="Short Sword of Quickness"> | Short Sword of Quickness | Haste while it is in the hand: a swing of 0.5 s, and you move twice as fast. The original 1.3 game gives it no power; ASCENT corrects this. |
+| <img src="icons/icon-45.png" alt="Mace of Disruption"> | Mace of Disruption | Against undead: double damage on d100 <= 5 x (level of the undead - 4); otherwise the undead is destroyed. |
+| <img src="icons/icon-42.png" alt="Flame Tongue"> | Flame Tongue | +2 to hit and +2 fire damage against a regenerating target, +4 and +4 against undead. |
+| <img src="icons/icon-33.png" alt="Dagger of Impaling"> | Dagger of Impaling | A backstab with a hit roll of 19 or 20 does +3 to 6 damage. |
+| <img src="icons/icon-20.png" alt="Short Bow of Speed"> | Short Bow of Speed | A bow with +2 to hit and damage. Haste while it is in the bow slot: half the wait between arrows, and you move twice as fast. The original 1.3 game gives it no power; ASCENT corrects this. |
 
 ## Other items with a use
 
-The Spider Pieces are listed in the order of the game's item list.
+|   | Item | Effect |
+|---|---|---|
+| <img src="icons/icon-129.png" alt="Gem of Curing"> | Gem of Curing | USE: cures your blindness; if you are not blind but hurt, Cure Serious Wounds (3 to 17 hit points). Not used up. You get one use at the start and one more for each new mission from Khelben; at other times: "You cannot use the Gem Of Curing at this time." |
+| <img src="icons/icon-185.png" alt="Orb of Insight"> | Orb of Insight | USE: it asks you questions and gives answers, a script of the quest. |
+| <img src="icons/icon-78.png" alt="Lantern"> | Lantern | Does nothing: it gives no light and has no use. |
+| <img src="icons/icon-161.png" alt="Lockpicks"> <img src="icons/icon-164.png" alt="Apprentice Lockpicks"> <img src="icons/icon-162.png" alt="Journeyman Lockpicks"> <img src="icons/icon-163.png" alt="Master Lockpicks"> | Lockpicks, Apprentice Lockpicks, Journeyman Lockpicks, Master Lockpicks | In the lockpick place, for a thief: Open Locks +5, +10, +15, +20. |
 
-| Item | Effect |
-|---|---|
-| Gem of Curing | USE: cures your blindness; if you are not blind but hurt, Cure Serious Wounds (3 to 17 hit points). Not used up. You get one use at the start and one more for each new mission from Khelben. ASCENT allows one use for each rest instead. |
-| Orb of Insight | USE: it asks you questions and gives answers, a script of the quest. |
-| Lantern | Does nothing: it gives no light and has no use. |
-| Lockpicks, Apprentice Lockpicks, Journeyman Lockpicks, Master Lockpicks | In the lockpick place, for a thief: Open Locks +5, +10, +15, +20. |
-| Spider Piece | USE with charges: turns undead as a cleric of level 2. |
-| Spider Piece | USE with charges: you know the whole map. |
-| Spider Piece | USE with charges: each person in sight gets one of three, at random: killed unless it saves, hit by a random spell (Burning Hands, Color Spray, Confusion, Continual Light (Mage), Dispel Magic, Fireball, Hold Person, Lightning Bolt, Magic Missile, Magical Stone, Melf's Acid Arrows, Melf's Minute Meteors, Scare, Slow), or frozen for its level in seconds unless it saves. |
-| Spider Piece | Using it does nothing. |
-| Spider Piece | USE with charges: Fear around you, and Aid, Magical Vestment, Fly, Protection From Fire, Resist Fire, Flame Walk and Strength on you. |
-| Spider Piece | USE with charges: the view visits each creature in turn for 1 to 3 seconds. |
-| Spider Piece | USE with charges: a quest event. |
-| Assembled Spider | USE with charges: Spider Climb, Free Action, Haste and Infravision with no end. |
-| Spider Piece | USE with charges: all your hit points, and Aid, Shield, Feather Fall, Improved Invisibility, Magical Vestment, Prayer, Protection From Evil, Resist Fire and Stone Skin; then Cure Blindness or Deafness if needed. |
+## Spider Pieces
+
+The pieces of Lolth's spider are quest items for every class. Eight of them have the name Spider Piece, but each has its own picture in the item list, and its own picture on the floor too. The pictures are the parts of a black spider on sand. Three pairs are mirror images: look at which side the legs or the cut edge of the body are on. Each use takes one charge; with no charge left, "Nothing happens...".
+
+|   | Item | Picture | USE | Taken by the statue |
+|---|---|---|---|---|
+| <img src="icons/icon-188.png" alt="Spider Piece"> | Spider Piece | Two black legs, bent at the lower right, reaching up to the left. | Turn undead as a cleric of level 2 x your first class level + 1. | Yes, the statue of the last level takes it. |
+| <img src="icons/icon-189.png" alt="Spider Piece"> | Spider Piece | Two black legs, bent at the lower left, reaching up to the right. The mirror image of the piece above. | You know the whole map of the level. | Yes, the statue of the last level takes it. |
+| <img src="icons/icon-190.png" alt="Spider Piece"> | Spider Piece | A red-brown hourglass: the waist of the spider. | Each person in sight (human, drow and the like) gets one of three at random: death unless it saves, a random spell (Burning Hands, Color Spray, Confusion, Continual Light (Mage), Dispel Magic, Fireball, Hold Person, Lightning Bolt, Magic Missile, Magical Stone, Melf's Acid Arrows, Melf's Minute Meteors, Scare, Slow), or it spins in place unless it saves (how the spin ends is not known). | Yes, the statue of the last level takes it. |
+| <img src="icons/icon-191.png" alt="Spider Piece"> | Spider Piece | An empty square of sand, with no drawing on it. | Nothing happens: this piece has no use. | No. It lies in the last level, and the statue does not take it. |
+| <img src="icons/icon-192.png" alt="Spider Piece"> | Spider Piece | Two black legs that start at the upper right and hang down to the lower left. | Fear around you, and Aid, Magical Vestment, Fly, Protection From Fire, Resist Fire, Flame Walk and Strength on you. | Yes, the statue of the last level takes it. |
+| <img src="icons/icon-193.png" alt="Spider Piece"> | Spider Piece | Two black legs that start at the upper left and curve down to the lower right, like a sickle. Almost the mirror image of the piece above. | The view visits each creature of the level in turn, for 1 to 3 seconds each. | Yes, the statue of the last level takes it. |
+| <img src="icons/icon-194.png" alt="Spider Piece"> | Spider Piece | The left half of the black body, with a pale hourglass mark. The cut edge is at the right. | A quest script runs. | Yes, the statue of the last level takes it. |
+| <img src="icons/icon-196.png" alt="Spider Piece"> | Spider Piece | The right half of the black body, with a pale hourglass mark. The cut edge is at the left: the mirror image of the piece above. | All your hit points, and Aid, Shield, Feather Fall, Improved Invisibility, Magical Vestment, Prayer, Protection From Evil, Resist Fire and Stone Skin on you; then Cure Blindness or Deafness if you need it. | Yes, the statue of the last level takes it. |
+| <img src="icons/icon-195.png" alt="Assembled Spider"> | Assembled Spider | The whole black spider with eight legs. | Spider Climb, Free Action, Haste and Infravision with no end. | No. It lies behind the wall that the statue opens, and later triggers of the level need it. |
+
+The statue of the last level takes seven pieces and then opens a wall; the Assembled Spider lies behind it.
 
 Potions, wands and scrolls have their own pages: [[Potions]], [[Wands]], [[Scrolls]].
 
 ## Notes
 
-- The 1.3 readme lists new items: Potion of Invisibility, Ring of Wizardry, Cloak of Lathandar, Drowslayer and +3 Longsword. In the game the Potion of Invisibility is the second "Potion of Agility", the Ring of Wizardry is the "Ring of Warmth", and the Cloak of Lathandar is the second "Cloak of Elvenkind". There is no Drowslayer and no +3 Longsword.
+- Quest items cannot be dropped ("You can't drop that."): the keys, the Spider Pieces, the Spider Amulet, the Cursed Scroll and the other items of the quests.
+- A stack that does not fit in your inventory: you take what fits, and the rest stays on the floor. The original 1.3 game loses the rest; ASCENT corrects this.
+- The 1.3 readme lists new items: Potion of Invisibility, Ring of Wizardry, Cloak of Lathandar, Drowslayer and +3 Longsword. ASCENT spells the name of the god Lathander.
+- ASCENT corrects these item names (the option -origitems gives the names of 1.3): "Cloak of Lathandar" is Cloak of Lathander; "Armoring" is Ring of Armoring; "Black Key" is Black Gem Key; "Club+1" is Club +1; "thief scroll" is Thief Scroll.
 - The game does not identify items: every item shows its real name.
+- Some items share a picture in the item list, and only the name tells them apart: the Orb of Insight and the Scarab Beetle; the Gem of Curing, the Banegem and the Kossuth Ruby; the Flamesword and the Violet Gem Key.
+
+## Rulebook items
+
+The setting "Rulebook items" of the Improvements menu gives these items the values of the AD&D 2nd edition rulebooks. It is off by default, because it changes the balance of the game. The tables of the pages show the values of 1.3. PHB: Player's Handbook. DMG: Dungeon Master Guide.
+
+| Item | 1.3 | Rulebook items | Source |
+|---|---|---|---|
+| Scimitar | a thief can use it | not for a thief | PHB p. 54 |
+| Dwarven Scimitar | a thief can use it | not for a thief | PHB p. 54 |
+| Scimitar +1 | a thief can use it | not for a thief | PHB p. 54 |
+| Shield | a thief can use it | not for a thief | PHB p. 54 |
+| Shield +1 | a thief can use it | not for a thief | PHB p. 54 |
+| Shield +2 | a thief can use it | not for a thief | PHB p. 54 |
+| Mace of Disruption | 1d6+1, to hit +1 | 1d6+2, to hit +1 | Encyclopedia Magica vol. 2, PDF page 261 (from the DMG) |
+| Arrows +1 | 1d6+1, to hit 0 | 1d6+1, to hit +1 | DMG p. 189, Table 109 |
+| Arrows +2 | 1d6+2, to hit 0 | 1d6+2, to hit +2 | DMG p. 189, Table 109 |
+| Wand of Lightning Bolts | every class can use it | only a mage can use it | DMG p. 185, Table 94 |
 
 Where these numbers come from: [[Sources]].

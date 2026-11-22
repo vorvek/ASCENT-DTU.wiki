@@ -6,9 +6,12 @@ Where the numbers of these pages come from. The pages are written by the script 
 
 | Kind | Source |
 |---|---|
-| Item and spell names, damage dice, to-hit and damage bonuses, values, class flags, spell levels, radii | the item and spell lines (`$WEAPON`, `$ARMOR`, `$OBJECT`, `$SPELL`) of the table `YPINN.BIN` |
+| Item and spell names, damage dice, to-hit and damage bonuses, values, class flags, spell levels, radii | the item and spell lines (`$WEAPON`, `$ARMOR`, `$OBJECT`, `$SPELL`) of the table `YPINN.BIN`, after the table fixup of `DTUGAME.EXE` (below) |
 | Race, class, ability, experience, THAC0, hit point, saving throw, slot, thief and turn undead tables; armor class of the items | data tables of `DTUGAME.EXE` (below) |
 | Spell effects, durations, saves, item effects, potion effects | the code of `DTUGAME.EXE`: the spell cases of 0x8CFFF (jump table 0x8CF1F), the item use 0x37A6A, the worn item bits 0xAFB55 |
+| Icons of the items and spells | `icon=` of the item or spell line after the table fixup; the picture is that cell of the high resolution icon sheet, entry 24 of `FEBGND.DAT` (32x32 cells, eight in a row: icon n at column n & 7, row n / 8; 0x3420C, 0x36E3F), in the colors of `PALETTE.256`, with color 255 transparent |
+
+The icons of the item and spell tables come from the game files of Descent to Undermountain. They are the property of their owner and are shown here only to identify the items and spells.
 
 ## Units
 
@@ -16,9 +19,13 @@ Where the numbers of these pages come from. The pages are written by the script 
 - Game seconds: the game messages call 60 of them a minute and 3600 an hour.
 - Spell missiles fly 100 units (50 ft) per second: no `$SPELL` line has `speed=`, and the default of the reader 0x242F6 is 100.0. They live 30 s, Lightning Bolt 2 s and Melf's Acid Arrows (L/3 + 1) minutes (0x56FF6 writes the life of the missile template).
 
+## The table fixup
+
+After it reads the tables, `DTUGAME.EXE` writes fixed values into fixed lines of the item, weapon, armor and spell tables (0x1A344, called at 0x1C8F9). The game never shows the table text of these fields, so the pages show the values after the fixup. It renames ten items and spells (Produce Fire, Find Traps, Cure Blindness or Deafness, Drowslayer, Longsword +3, Dwarven Scimitar, Ring of Wizardry, Gauntlets of Dexterity, Cloak of Lathandar, Potion of Invisibility), copies four spell lines to make the cleric versions 52 to 55, and changes ranges, radii, the area flag, damage dice, classes and prices. The full list is in `engine/main/dtutblfix.c` of ASCENT; `tools/check_tblfix.py` prints each change (124 lines of `YPINN.BIN`).
+
 ## The tables of all levels
 
-The item and spell lines of the level tables were compared with `YPINN.BIN`: names, dice, bonuses, values, classes, spell levels, ranges, radii, durations, types and the rule flags. 31 tables are levels of the mission list `DTU.MSN`; all of them agree. The mission levels `playgrnd`, `madlands` have no table of their own in the unpacked files.
+The item and spell lines of the level tables were compared with `YPINN.BIN`: names, dice, bonuses, values, classes, spell levels, ranges, radii, durations, types and the rule flags. 31 tables are levels of the mission list `DTU.MSN`; all of them agree. The mission levels `madlands`, `playgrnd` have no table of their own in the unpacked files.
 
 The tables `BASE.BIN`, `BAT1.BIN`, `CLAN.BIN`, `CLAN4.BIN`, `DEMO.BIN`, `DROW.BIN`, `MINES1.BIN`, `MOIN1.BIN`, `MULHOR.BIN`, `NETHER.BIN`, `PORTAL.BIN`, `PRISON1.BIN`, `SPIDER.BIN`, `THIEF.BIN`, `TRAIN1.BIN` are not levels of the mission. Of these, `BASE.BIN`, `DEMO.BIN`, `MINES1.BIN`, `MOIN1.BIN`, `PRISON1.BIN`, `SPIDER.BIN`, `TRAIN1.BIN` differ from `YPINN.BIN` (older dialects of the table, docs/formats/tbl.md); the pages do not use them.
 
@@ -78,7 +85,7 @@ The tables `BASE.BIN`, `BAT1.BIN`, `CLAN.BIN`, `CLAN4.BIN`, `DEMO.BIN`, `DROW.BI
 
 ## Spell code
 
-L is the caster level: 0x91EC1 returns the level of the class of the spell. For a mage spell it takes the first class that is not a cleric, so a fighter or a thief casts a mage wand at the own class level. The damage function is 0x91BC3 (each die `rand() % sides + 1`, then the per level part), the area function 0x90CEF, the save function 0xAE596 (category 4 for spells).
+L is the caster level: 0x91EC1 returns the level of the class of the spell. For a mage spell it takes the first class that is not a cleric, so a fighter or a thief casts a mage wand at the own class level. The damage function is 0x91BC3 (each die `rand() % sides + 1`, then the per level part), the save function 0xAE596 (category 4 for spells). The area function 0x90CEF takes each object within radius + L x level_radius units (0x90D20 to 0x90D37: the high words of the dwords at Spell_info+6 and +0xA are the words `radius`, +8, and `level_radius`, +0xC, of the reader 0x242F6), with the quick distance. After the table fixup every area spell has level_radius 0. ASCENT uses the same sum (dtu_spell_area) with the exact distance.
 
 | Spell | Line | Code | Detail |
 |---|---|---|---|
@@ -87,44 +94,44 @@ L is the caster level: 0x91EC1 returns the level of the class of the spell. For 
 | Armor | 2 | 0x8D4E7, 0xB05D9 |  |
 | Bless | 3 | 0x8D58E, 0x2AD27 |  |
 | Burning Hands | 4 | 0x8D614, 0x911AA |  |
-| Chill Touch | 5 | 0x8D62F, 0x29E3D | The case acts only when the target is the caster (0x8D633); the line is not self-cast, so the missile never hits the caster. The cold dice of the line are never rolled. |
+| Chill Touch | 5 | 0x8D62F, 0x29E3D | The case acts only when the target is the caster (0x8D633). The table line is not self-cast; the table fixup (0x1A65E) sets the cast on the caster. The cold dice of the line are never rolled. |
 | Color Spray | 6 | 0x8D6D4 |  |
 | Confusion | 7 | 0x8DB82 |  |
-| Continual Light (Cleric) | 8 | 0x8DC1D, 0x90CEF |  |
-| Continual Light (Mage) | 9 | 0x8DC1D, 0x90CEF |  |
+| Continual Light (Cleric) | 8 | 0x8DC1D, 0x90CEF | Light 60.0 (player_light of the table fixup). A light-sensitive creature that fails would also take the damage of the line, which is 0. |
+| Continual Light (Mage) | 9 | 0x8DC1D, 0x90CEF | Light 60.0 (player_light of the table fixup). A light-sensitive creature that fails would also take the damage of the line, which is 0. |
 | Cure Light Wounds | 10 | 0x8DE4B |  |
 | Cure Serious Wounds | 11 | 0x8DF37 |  |
 | Detect Magic | 12 | 0x8E019 | Sets effect bit 6. The renderer reads it (0x670DB, 0x75726). |
-| Dispel Magic | 13 | 0x8E0B5, 0x56D36 | The line has cast_in_front, which sets the self-cast bit (+0x37 bit 0, 0x253C7), so 0x56A0D casts it on the player. |
+| Dispel Magic | 13 | 0x8E0B5, 0x90CEF | The table fixup (0x1A8ED) writes flags 0x803: AREA, and +0x37 bit 3, with which 0x90CEF also takes objects that are not creatures. The table line had cast_in_front (a cast on the caster); the fixup removes it. |
 | Fear | 14 | 0x8E2D8, 0x13407, 0x903D4 |  |
 | Feather Fall | 15 | 0x8E464, 0x9DEDD |  |
-| Fireball | 16 | 0x8E55C, 0x91BC3 | The case sets #fire_damage_dice = min(L, 10); the sides are 0 (fire_damage_dice=0 in every table). Each 0-sided die adds 0 (see the divide error handler), so the damage is fire_damage_level x L = 6L. Type TARGET: only the creature hit. |
-| Flaming Sphere | 17 | 0x8E5B1 |  |
+| Fireball | 16 | 0x8E55C, 0x91BC3 | The table fixup (0x1A972) writes fire_damage_dice=6, #1, level 0 and flags 0x803 (AREA, objects too); the case sets #fire_damage_dice = min(L, 10). The table text has 0 sides and 6 per level (6L, one target). |
+| Produce Fire | 17 | 0x8E5B1, 0x91BC3 | The table fixup (0x1AD67) makes line 17 (Flaming Sphere, mage) the cleric spell Produce Fire of level 4: fire 1d4 + 1 per level, the flags of Fireball (AREA, objects too), radius 24, the sounds of Fireball, the value of Abjure. |
 | Flame Walk | 18 | 0x8E5D1 |  |
 | Fly | 19 | 0x8E665 |  |
 | Free Action | 20 | 0x8E6F2 |  |
 | Haste | 21 | 0x8E79C, 0x9DE13, 0x41EC3 |  |
-| Hold Person | 22 | 0x8E85A |  |
+| Hold Person | 22 | 0x8E85A, 0x56FF6 | The counter Spell_info+0x49 is 1d4 at each cast (0x56FF6); the case needs it above 0 and takes 1 for each hold (0x8E8C5). |
 | Hold Undead | 23 | 0x8EA21 |  |
 | Improved Invisibility | 24 | 0x8EB53 |  |
-| Infravision | 25 | 0x8EBE8 |  |
+| Infravision | 25 | 0x8EBE8 | (L + 2) x 3600 s in 16.16 fixed point wraps from L = 8 (Dtu_fix_spell_hours). The case also gives the effect to a half-elf (race byte 0), who has infravision by race. |
 | Invisibility | 26 | 0x8ECB4 |  |
-| Jump | 27 | 0x8ED20, 0x9EA62 |  |
-| Knock | 28 | 0x8FFE5, 0x26C2F | The case of 0x8CFFF has no code; the door code is in the wall hit 0x26C2F (0x7E859), which a self-cast spell never reaches. |
+| Jump | 27 | 0x8ED20, 0x9EA62 | Jump strength 2.0 instead of 1.5 (0x9EA62). |
+| Knock | 28 | 0x8FFE5, 0x26C2F | The case of 0x8CFFF has no code; the door code is in the wall hit 0x26C2F (0x7E859). The table line has self_cast_ok and cast_in_front (a cast on the caster, no missile); the table fixup (0x1A73F) writes flags 2 and removes them. |
 | Levitate | 29 | 0x8EDB2, 0x9DEAE |  |
-| Light (Mage) | 30 | 0x8DC1D, 0x90CEF |  |
-| Light (Cleric) | 31 | 0x8DC1D, 0x90CEF |  |
-| Lightning Bolt | 32 | 0x8EE76, 0x91BC3 | As Fireball: #elec_damage_dice = min(L, 10) dice of 0 sides add 0; elec_damage_level 6. The missile lives 2 s. |
-| Magic Missile | 33 | 0x8EED5, 0x56FF6 | damage_bonus=1 of the line is not added (0x91BC3 does not read it). |
+| Light (Mage) | 30 | 0x8DC1D, 0x90CEF | Light 20.0 (player_light of the table fixup). |
+| Light (Cleric) | 31 | 0x8DC1D, 0x90CEF | Light 20.0 (player_light of the table fixup). |
+| Lightning Bolt | 32 | 0x8EE76, 0x91BC3 | The table fixup (0x1AABA) writes elec_damage_dice=6, #1, level 0 and flags 0x802; the case sets #elec_damage_dice = min(L, 10): 1d6 per level, at most 10d6. The missile lives 2 s. |
+| Magic Missile | 33 | 0x8EED5, 0x56FF6 | The table fixup (0x1AABA) writes damage_level=1; the dice are rolled at level 1. damage_bonus=1 of the line is not added (0x91BC3 does not read it). |
 | Magical Stone | 34 | 0x8EEFE |  |
 | Magical Vestment | 35 | 0x8EF49, 0xB0606 |  |
-| Melf's Acid Arrows | 36 | 0x8EFE0, 0x56FF6 | Dtu_fix_melf_acid (dtuspell.c melf_acid_hit, acid_frame). 1.3: #acid_damage_dice = 2 (L/3) + 2 dice of 0 sides (no acid_damage_dice key in any table) add 0; acid_damage_level 4. The missile lives (L/3 + 1) minutes. The later rounds of acid are not in the level state and end at a save and load. |
+| Melf's Acid Arrows | 36 | 0x8EFE0, 0x56FF6 | Dtu_fix_melf_acid (dtuspell.c melf_acid_hit, acid_frame). 1.3: the table fixup (0x1AB90) writes acid 4 sides and level 0; the case sets #acid_damage_dice = 2 (L/3) + 2. The missile lives (L/3 + 1) minutes. The later rounds of acid are not in the level state and end at a save and load. |
 | Melf's Minute Meteors | 37 | 0x8F021 |  |
 | Prayer | 38 | 0x8F078, 0x56D6A |  |
 | Protection From Evil | 39 | 0x8F116, 0x2AD36 |  |
 | Protection From Fire | 40 | 0x8F1B2 |  |
 | Rary's Mnemonic Enhancer | 41 | 0x8F21D |  |
-| Resist Cold | 42 | 0x8F2FA |  |
+| Cure Blindness or Deafness | 42 | 0x8F2FA |  |
 | Resist Fire | 43 | 0x8F3CD |  |
 | Scare | 44 | 0x8F467 |  |
 | Shield | 45 | 0x8F6AE, 0xB0659 |  |
@@ -132,9 +139,9 @@ L is the caster level: 0x91EC1 returns the level of the class of the spell. For 
 | Slow | 47 | 0x8FAD8 |  |
 | Spider Climb | 48 | 0x8FBEE, 0xB3038 |  |
 | Stone Skin | 49 | 0x8FC7A, 0x2AE44 |  |
-| Strength | 50 | 0x8FCFA | The time L x 3600 s overflows the 16.16 fixed point timer from L = 10 on. |
-| Burning Hands | 51 | 0x8E4F6 | The line is a second Burning Hands (cold, ice.bbm), but the case is Find Traps: Find/Remove Traps counts as 100% and the search runs each frame. The line is type AREA and not self-cast: it fires one missile and gives the effect to everyone in the area at the hit. The creature weapon Ice Shards (weapon 79) casts it. |
-| Hold Person | 52 | 0x8E85A |  |
+| Strength | 50 | 0x8FCFA | The time L x 3600 s overflows the 16.16 fixed point timer from L = 10 on (Dtu_fix_spell_hours). |
+| Find Traps | 51 | 0x8E4F6 | The table line is a second Burning Hands; the table fixup (0x1AE9A) names it Find Traps, a cleric spell of level 2 cast on the caster (flags 0x102). The case: Find/Remove Traps counts as 100% and the search runs each frame. The creature weapon Ice Shards (weapon 79) casts it. |
+| Hold Person | 52 | 0x8E85A, 0x56FF6 | The counter Spell_info+0x49 is 1d4 at each cast (0x56FF6); the case needs it above 0 and takes 1 for each hold (0x8E8C5). |
 | Protection From Evil | 53 | 0x8F116 |  |
 | Detect Magic | 54 | 0x8E019 |  |
 | Dispel Magic | 55 | 0x8E0B5 |  |
@@ -154,7 +161,7 @@ L is the caster level: 0x91EC1 returns the level of the class of the spell. For 
 | Potion of Hill Giant Strength | case 0x50 |
 | Poshun uv Hil Gient Inteljuns | case 0x51 |
 | Potion of Infravision | case 0x52 |
-| Potion of Agility | case 0x53 |
+| Potion of Invisibility | case 0x53 |
 | Potion of Invulnerability | case 0x54, 0x2A24A |
 | Potion of Jumping | case 0x55 |
 | Potion of Luck | case 0x56, 0x2A87B (P+0x1A58, day clock bit P+0x83) |
@@ -163,7 +170,12 @@ L is the caster level: 0x91EC1 returns the level of the class of the spell. For 
 | Gem of Curing | case 2 of 0x37A6A (0x3890F) |
 | Scroll, thief scroll | cases 0x66 and 0x7F of 0x37A6A, text screen 0x9DC42 |
 | Cursed Scroll | case 0x6A of 0x37A6A |
-| Spider Pieces | cases 0x12 to 0x1A of 0x37A6A |
+| Spider Pieces | cases 0x12 to 0x1A of 0x37A6A: misc 18 turn undead at level (class 1 level + 1) x 2 (0x38196), 19 the map, 20 the people in sight (0x385D3), 21 no case, 22 Fear and seven spells, 23 the view of each creature (0x38268), 24 script 0x1FC, 25 the Assembled Spider, 26 all hit points and nine spells. The statue of FLAME takes 18, 19, 24, 26, 22, 23 and 20 |
+| Ring of Armoring | 0xB0014, 0xB01B6, 0xAFAD1 (after the caps 0xB05FC, 0xB064F, 0xB067C) |
+| Boots (misc 8) | the boot place counts only an armor line (0xAFBC8) |
+| Drowslayer (weapon 13) | use 0x37B58, drop 0xB7197, warp 0x59D2D, script 0x1FD |
+| Plot items cannot be dropped | 0xB611C |
+| Partial stacks | 0xB65BB (1.3 cuts the count to stack_limit) |
 | Worn items | the item bits of 0xAFB55 |
 | Weapon powers | 0x2AB9F, 0x2B1F2, 0xB337E, 0xAFB55, 0xB038F |
 
@@ -186,7 +198,7 @@ L is the caster level: 0x91EC1 returns the level of the class of the spell. For 
 | Infravision spell and ring: race byte 0 (human, half-elf) | 0x8EBE8, 0xB0968 |
 | Racial search for secret doors | 0xB3ECE |
 | Mage spell refused in armor without MAGIC_OK | 0x41A4D |
-| Spell slots filled by a rest and a new level | 0x3551B, 0x3575B |
+| Spell slots filled by a rest, a new character and the way from Waterdeep into the dungeon; not by a level change or a load | 0x3551B (0x3608B, 0x8BFFE, 0x42284), 0x3575B |
 | Wisdom divides Fear, Scare, Hold Person and the Color Spray stun on the player | 0x8DAA2, 0x8E338, 0x8E8FA, 0x8F57F |
 | Charisma market prices | 0x86F75 |
 | Thief skills | 0xB3038, 0xB31BD (Open Locks), 0xB3400, 0xB4196 (Move Silently), 0xB333F (Hide In Shadows), 0x951DE (Climb Walls), 0xB337E (backstab), worn items 0xAFB55 |
@@ -194,7 +206,7 @@ L is the caster level: 0x91EC1 returns the level of the class of the spell. For 
 | Rest place: again after 300 s | 0x3E1F6 |
 | Armor class order and limits | 0xAFB55, armor table 0x145C04 |
 | Melee swing max(fire_wait, 1.0) s, Slow doubles it | 0x441E9 |
-| Missile fire rate fire_wait (default 0.25 s, 0x207E7) | 0x56A0D |
+| Missile fire rate fire_wait (default 0.25 s, 0x207E7): the timer of 1.3 never limits it | 0x56A0D, 0x56BB0 |
 | Weapon resistant creatures and the magic flag | 0x29D9D |
 | Thrown and other missiles take the crossbow bonus; arrows the bow bonus | 0x2AB0A |
 | Critical hit rolls twice; fumble drop | 0x29A9C, 0xAE837 |
@@ -209,10 +221,12 @@ These rules were open questions of the reverse engineering. Each was decided fro
 
 | Rule | Evidence |
 |---|---|
-| Fireball, Lightning Bolt and Melf's Acid Arrows do only the damage per level (6, 6, 4 per level). | The count of the 0-sided dice is set by the cases 0x8E592, 0x8EEAB, 0x8EFE0. 0x91BC3 divides by the sides with `idiv dword ptr [esp]` (0x91C25, 0x91C8E, 0x91CEC, 0x91D4E). The divide error handler of div0.asm (div0_init(1) at 0xB8323, handler 0xF6D94, saturate mode, no lists) returns remainder 0 and, because it decodes the SIB form wrongly, resumes after the next instruction `inc edx`. So each 0-sided die adds 0. Emulated from 0xF6E18 for all four addresses. |
+| The table text of Fireball, Lightning Bolt and Melf's Acid Arrows has 0-sided dice, which add 0. The table fixup gives them 6, 6 and 4 sides, so 1.3 never rolls the 0-sided dice; only -rawtables of ASCENT shows the rule. | The count of the 0-sided dice is set by the cases 0x8E592, 0x8EEAB, 0x8EFE0. 0x91BC3 divides by the sides with `idiv dword ptr [esp]` (0x91C25, 0x91C8E, 0x91CEC, 0x91D4E). The divide error handler of div0.asm (div0_init(1) at 0xB8323, handler 0xF6D94, saturate mode, no lists) returns remainder 0 and, because it decodes the SIB form wrongly, resumes after the next instruction `inc edx`. So each 0-sided die adds 0. Emulated from 0xF6E18 for all four addresses. |
 | Arrows +1 do 1d6+1, Arrows +2 1d6+2, Magic Arrow 1d6. | The lines have no `damage_dice`. The `$WEAPON` reader 0x209F3 calls 0x207E7 first, which sets sides 6 and count 1 (0x208D7, 0x208DB). 0x2AF5E rolls them (0x2B077) and adds `damage_bonus` (0x2B1E7). |
-| The Short Sword of Quickness never casts Haste. | `PC_spell` (Weapon_info+0x3A) is read only in 0x56A0D (0x56B1C, 0x56CA4). Its one caller 0x44300 calls it only for a spell (type 0x11) or a weapon with `attack_type` 0 (0x44423 to 0x44445). The sword is a melee weapon (default `attack_type` 1). |
-| The Short Bow of Speed has no Haste. | `pc_spell1` of an `$OBJECT` line is stored only (docs/formats/tbl.md). |
+| The Short Sword of Quickness never casts Haste and has no Haste in 1.3. | `PC_spell` (Weapon_info+0x3A) is read only in 0x56A0D (0x56B1C, 0x56CA4). Its one caller 0x44300 calls it only for a spell (type 0x11) or a weapon with `attack_type` 0 (0x44423 to 0x44445). The sword is a melee weapon (default `attack_type` 1). |
+| The Short Bow of Speed has no Haste in 1.3. | The line has `pc_spell1=21`. The image has no keyword `pc_spell1` (`PC_spell` 0x1121AD, `PC_spell_2` 0x112742), and the code of the worn items 0xAFB55 does not read the bow slot. ASCENT gives the Haste (docs/re/combat.md, section A8). |
+| Arrows, bolts and thrown weapons have no wait between shots in 1.3. | The fire timer of 0x56A0D starts again when the function was not called in the last two frames (0x56BB0), and each shot ends the request, which needs a new key press. `fire_wait` is read only at 0x4421B (melee swing) and 0x56C01 (this timer). |
+| No class or level gives more attacks. | The melee gate 0x41E36 reads the game time, the time of the last attack 0x13B74B, the swing time of the model and the Haste bit (0x41EC3). 0x13B74B has no other reference. |
 | Gem of Curing: one use at the start, one more for each mission. | 0x3891B: the use counter P+0x1D4D73 must be <= 0x8445A(), the mission number 0x13E588 (0 at a new game, 0x82BC7; the next mission at Khelben, 0x83E5E). 0x389E0 adds 1. No other code writes the counter. |
 | The Scroll shows Khelben's mission summary; found Scrolls show their own text. | Case 0x66 calls 0x9DC42 with the count of the item. 0x9CEA3: count 0 (the Scroll of a new character) takes the mission blurb table 0x1451E5[mission]; another count n takes the text table 0x144FE5[n] (0x144DE5[n], longer texts, in the high resolution). Both hold entries of `FETXT` (for example 271 "Quest One: Corner the Kobolds", 141 "A Brief History of Undermountain"). The levels give Scrolls counts 2 to 27. |
 | The thief scroll shows a picture clue. | Case 0x7F calls 0x9DC42(1): text 0x144FE5[1] = `FETXT` 270, which is the picture markup `~pc3`. |
@@ -226,13 +240,20 @@ These rules were open questions of the reverse engineering. Each was decided fro
 
 ## Corrections of ASCENT
 
-ASCENT corrects these defects of 1.3. The option turns the correction off.
+ASCENT corrects these defects of 1.3 that change the rules of these pages. Each setting is on by default unless the row says otherwise; the option turns it off for one run ("none": no option). The corrections of the physics, the creature movement, the sound and the triggers are in the reverse engineering notes.
 
 | Setting | Option | Correction |
 |---|---|---|
 | Dtu_fix_multiclass_thac0 | -origchar | Two classes take the better THAC0, not the worse. |
-| Dtu_fix_haste_attack | -origcombat | Haste halves the swing time; 1.3 makes it longer. |
-| Dtu_fix_chill_touch | -origcombat | Chill Touch acts on the caster; 1.3 fires it as a missile and it does nothing. |
+| Dtu_fix_level_hit_points | -origchar | The hit points of a new level are added to the hit points in use; 1.3 adds them to the maximum only (the hit points in use grow by 1/65536 of them). |
+| Dtu_fix_secret_door_names | -origchar | A door texture name that no table has makes no secret door; in 1.3 it matches texture 0, so some plain doors become secret doors (one more in THIEF2). |
+| Dtu_fix_one_hit | -origcombat | One hit roll for each swing; 1.3 rolls again in each frame of the hit (about 4 rolls at 60 frames per second). |
+| Dtu_fix_turn_undead | -origcombat | Turn undead keeps its d20 after a T result and does not spoil the next undead when the count is used up. |
+| Dtu_fix_spell_hours | -origcombat | Strength and Infravision do not end at once at a high caster level (10 and 8 in 1.3); their time stops at 4 hours 33 minutes. |
+| Dtu_fix_cure_aid | -origcombat | Cure Light Wounds and Cure Serious Wounds keep the extra hit points of Aid; 1.3 cuts the hit points to the maximum. |
+| Dtu_fix_haste_attack | -origcombat | Haste halves the swing time; 1.3 makes the melee attacks slower. |
+| Dtu_fix_missile_rate | -origcombat | Arrows, bolts and thrown weapons wait their Speed from one shot to the next (Haste halves it, Slow doubles it); in 1.3 each key press fires. |
+| Dtu_fix_speed_items | -origcombat | The Short Bow of Speed in the bow slot and the Short Sword of Quickness in the hand give Haste, as their table lines say; in 1.3 they have no power. |
 | Dtu_fix_magic_tint | -origobj | The blue tint of Detect Magic is drawn on all magic things in view; 1.3 draws it mostly on near ones. |
 | Dtu_fix_spell_save_repair | -origchar | Saves of older ASCENT versions get their spells moved back from the item list to the spell lists. |
 | Dtu_fix_stoneskin_word | -origcombat | Stone Skin keeps your other spell effects. |
@@ -241,11 +262,20 @@ ASCENT corrects these defects of 1.3. The option turns the correction off.
 | Dtu_fix_wizardry_ring | -origcombat | The Ring of Wizardry doubles the slots once. |
 | Dtu_fix_potion_frame | -origcombat | The intelligence potion does not depend on the frame rate. |
 | Dtu_fix_luck_coin | -origcombat | The Potion of Luck uses a coin flip, not the day clock. |
+| Dtu_fix_cursed_scroll | -origcombat | The Cursed Scroll can take up to all but one of your hit points; 1.3 does less than half a point. |
+| Dtu_fix_creature_missile | -origcombat | Creature missiles do not get the bonus of your bow and do not use up your Potion of Luck. |
+| Dtu_fix_partial_stack | -origobj | When a stack does not fit, you take what fits and the rest stays on the floor; 1.3 loses the rest. |
 | Dtu_fix_guild_peace | -origobj or -origguildpeace | When the Shadow Thieves are at peace with you, their members stay peaceful; 1.3 makes most of them hostile again at the level start. |
 | Dtu_fix_kobold_weapon | -origobj | The kobold spellcaster keeps its weapon on a return visit. |
 | Dtu_fix_drow5_shields | -origobj or -origdrow5 | The dragon hatchling of the drow level has its 100 hit points; 1.3 reads a wrong table entry. |
 | Dtu_fix_scenery_restore | -origobj | Breakable scenery keeps its hit points on a return visit; 1.3 sets it to 1. |
 | Dtu_fix_bane_texture | -origobj | Two spinning objects in Bane's level get their own texture; 1.3 takes it from the level played before. |
+| Dtu_fix_revive | -origobj or -origrevive | A killed troll (a regenerating creature) gets up again unless fire or acid hurt it, and gives its experience only when it stays dead; in 1.3 it never gets up. |
+| Dtu_fix_prison_items | -origprison | In the prison of the Shadow Thieves every item that you do not wear goes to the thieves; 1.3 loses every second item and copies the next one. |
+| Dtu_fix_market_charisma | none | The market uses the Charisma of your character; 1.3 uses the Charisma of the character made last in the same run of the program. |
+| Dtu_fix_market_sell_count | none | A sale adds the number sold to the stock of the market; 1.3 adds the number that you had. |
+| Dtu_fix_item_names | -origitems | Items with a wrong name show the right one: the Cloak of Lathander (1.3: Lathandar), the Ring of Armoring and three more. |
+| Dtu_rulebook_items (off by default) | -rulebookitems turns it on; -norulebookitems, -origitems and -noimprovements turn it off | The setting Rulebook items: some item values and class limits of the AD&D 2nd edition rulebooks. |
 
 ## Spell line values the game does not use
 
@@ -254,7 +284,7 @@ The spell lines have `range`, `level_range`, `duration` and `level_duration`. Th
 | Spell | Line | Range | duration | level_duration |
 |---|---|---|---|---|
 | Abjure | 0 | 60 ft | 3 | - |
-| Aid | 1 | 3 ft | 30 | 6 |
+| Aid | 1 | 0 ft | 30 | 6 |
 | Armor | 2 | 15 ft | -1 | 0 |
 | Bless | 3 | 180 ft | 36 | 0 |
 | Burning Hands | 4 | 10 ft | 3 | 0 |
@@ -262,24 +292,24 @@ The spell lines have `range`, `level_range`, `duration` and `level_duration`. Th
 | Color Spray | 6 | 120 ft | 10 | 0 |
 | Confusion | 7 | 120 ft | 12 | 6 |
 | Continual Light (Cleric) | 8 | 360 ft | -1 | 0 |
-| Continual Light (Mage) | 9 | 360 ft | -1 | 0 |
+| Continual Light (Mage) | 9 | 180 ft | -1 | 0 |
 | Cure Light Wounds | 10 | 3 ft | -1 | 0 |
 | Cure Serious Wounds | 11 | 60 ft | -1 | 0 |
 | Detect Magic | 12 | 45 ft | 60 | - |
-| Dispel Magic | 13 | 180 ft | -1 | 0 |
+| Dispel Magic | 13 | 360 ft | -1 | 0 |
 | Fear | 14 | 0 ft | 0 | 6 |
-| Feather Fall | 15 | 30 ft | 0 | 15 |
-| Fireball | 16 | 120 ft | 3 | 0 |
-| Flaming Sphere | 17 | 30 ft | -1 | 0 |
+| Feather Fall | 15 | 30 ft + 3 ft per level | 0 | 15 |
+| Fireball | 16 | 30 ft + 30 ft per level | 3 | 0 |
+| Produce Fire | 17 | 120 ft | -1 | 0 |
 | Flame Walk | 18 | 3 ft | 6 | 6 |
 | Fly | 19 | 3 ft | - | - |
 | Free Action | 20 | 3 ft | 0 | 60 |
-| Haste | 21 | 180 ft | 18 | 6 |
+| Haste | 21 | 0 ft | 18 | 6 |
 | Hold Person | 22 | 360 ft | 0 | 20 |
-| Hold Undead | 23 | 90 ft | - | - |
-| Improved Invisibility | 24 | 3 ft | 24 | 6 |
+| Hold Undead | 23 | 60 ft | - | - |
+| Improved Invisibility | 24 | 1.5 ft | 24 | 6 |
 | Infravision | 25 | 3 ft | 60 | 12 |
-| Invisibility | 26 | 3 ft | 36 | - |
+| Invisibility | 26 | 1.5 ft | 36 | - |
 | Jump | 27 | 3 ft | -1 | 0 |
 | Knock | 28 | 180 ft | -1 | - |
 | Levitate | 29 | 180 ft | 0 | 60 |
@@ -287,28 +317,28 @@ The spell lines have `range`, `level_range`, `duration` and `level_duration`. Th
 | Light (Cleric) | 31 | 360 ft | 360 | 60 |
 | Lightning Bolt | 32 | 120 ft + 30 ft per level | 3 | 0 |
 | Magic Missile | 33 | 180 ft + 30 ft per level | 3 | 0 |
-| Magical Stone | 34 | 60 ft | 18 | 0 |
+| Magical Stone | 34 | 90 ft | 18 | 0 |
 | Magical Vestment | 35 | 3 ft | 0 | 30 |
-| Melf's Acid Arrows | 36 | 360 ft | 3 | 0 |
-| Melf's Minute Meteors | 37 | 60 ft + 30 ft per level | 3 | 0 |
-| Prayer | 38 | 3 ft | 0 | 20 |
-| Protection From Evil | 39 | 3 ft | 0 | 20 |
+| Melf's Acid Arrows | 36 | 540 ft | 3 | 0 |
+| Melf's Minute Meteors | 37 | 210 ft + 30 ft per level | 3 | 0 |
+| Prayer | 38 | 0 ft | 0 | 20 |
+| Protection From Evil | 39 | 1.5 ft | 0 | 20 |
 | Protection From Fire | 40 | 3 ft | -1 | 0 |
 | Rary's Mnemonic Enhancer | 41 | 0 ft | -1 | 0 |
-| Resist Cold | 42 | 10 ft | 0 | 10 |
+| Cure Blindness or Deafness | 42 | 10 ft | 0 | 10 |
 | Resist Fire | 43 | 10 ft | 0 | 10 |
 | Scare | 44 | 90 ft + 30 ft per level | - | - |
 | Shield | 45 | 0 ft | 0 | 30 |
 | Sleep | 46 | 90 ft | 0 | 30 |
-| Slow | 47 | 270 ft | 18 | 6 |
+| Slow | 47 | 270 ft + 30 ft per level | 18 | 6 |
 | Spider Climb | 48 | 3 ft | 18 | 6 |
 | Stone Skin | 49 | 10 ft | -1 | 0 |
 | Strength | 50 | 10 ft | 0 | 36 |
-| Burning Hands | 51 | 10 ft | 3 | 0 |
+| Find Traps | 51 | 10 ft | 3 | 0 |
 | Hold Person | 52 | 360 ft | 0 | 20 |
-| Protection From Evil | 53 | 3 ft | 0 | 20 |
+| Protection From Evil | 53 | 1.5 ft | 0 | 20 |
 | Detect Magic | 54 | 45 ft | 60 | - |
-| Dispel Magic | 55 | 180 ft | 3 | 0 |
+| Dispel Magic | 55 | 360 ft | -1 | 0 |
 
 ## Other spell table lines
 
@@ -316,7 +346,6 @@ Lines of the spell table that are not on the spell pages.
 
 | Line name | Line | Why |
 |---|---|---|
-| Burning Hands | 51 | A data artifact: a second Burning Hands line with the code of Find Traps. The line is a second Burning Hands (cold, ice.bbm), but the case is Find Traps: Find/Remove Traps counts as 100% and the search runs each frame. The line is type AREA and not self-cast: it fires one missile and gives the effect to everyone in the area at the hit. The creature weapon Ice Shards (weapon 79) casts it. |
 
 ## Other weapon lines
 
@@ -331,8 +360,6 @@ Lines for spells, traps and creatures, and lines that the tables mark as unused.
 | 4 | Magic Scroll | template of a scroll cast |
 | 5 | Magic Bow | template of a spell arrow |
 | 10 | DO NOT USE | named DO NOT USE |
-| 13 | Wand of Lightning Bolts | a missile line without pc_spell, 5d6. 0x2B1F2 has code for weapon 13 (+2 to hit and double damage against creatures with Robot_info+0xD9 bit 8, and a use that casts Continual Light, Free Action and Protection From Evil for a Lawful Good character), probably the Drowslayer of the readme; with this line the code is never reached |
-| 14 | Black Lightning | Black Lightning (creature) |
 | 15 | Bomb | Bomb (trap) |
 | 16 | Lava Flames | Lava Flames (trap) |
 | 17 | Mini Flames | Mini Flames (trap) |
@@ -362,8 +389,8 @@ Lines for spells, traps and creatures, and lines that the tables mark as unused.
 
 - Sword of W'hin: `ac_adjustment`, `adjust_strength`, `adjust_dexterity`. Its powers are code for the item number.
 - Flame Arrow: `levels_per_use=5`.
-- Armoring: `pc_spell=2` (Armor). The code sets an item bit that nothing reads.
-- Ring of Warmth: `pc_spell=42`. Its power is code for the item number.
+- Ring of Armoring: `pc_spell=2` (Armor). Its power is code for the item number (0xB0014, 0xB01B6 set a flag that 0xAFAD1 reads for a mage).
+- Ring of Wizardry: `pc_spell=42`. Its power is code for the item number.
 - Glim-Gauntlet: `player_light=1`. Lantern: `player_light=3`, `lightcast=3`.
 - Gloves, Glim-Gauntlet, Gauntlets of Ogre Power, Elven Cloak: the AC bonus is in the executable table 0x145C04 only; the lines have no `armor_class_decrement`. Where a line has one, it agrees with the table.
 - Potions: `pc_spell2`, `duration` and the `set_` keywords. Each potion is code for its number.

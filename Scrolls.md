@@ -8,11 +8,13 @@ Only a mage or a cleric can put a spell item in a hot key box, and its class mus
 
 ## Other scrolls
 
-| Scroll | Effect |
-|---|---|
-| Scroll | USE: read its contents. |
-| Cursed Scroll | USE: the screen shakes, then each of these with a 50% chance: Confusion, Continual Light, Scare, Hold Person and Fireball on you, the map forgotten, and each ability score set to a random value from 1 to its value. Then damage from 0 to your hit points - 1. Quest item. |
-| Scroll of the Illithids | Quest item. Using it does nothing. |
-| Thief scroll | USE: shows a clue. Quest item. |
+|   | Scroll | Effect |
+|---|---|---|
+| <img src="icons/icon-140.png" alt="Scroll"> | Scroll | USE: read its contents. |
+| <img src="icons/icon-141.png" alt="Cursed Scroll"> | Cursed Scroll | USE: the screen shakes, then each of these with a 50% chance: Confusion, Continual Light, Scare, Hold Person and Fireball on you, the map forgotten, and each ability score set to a random value from 1 to its value. Then damage from 0 to your hit points - 1. Not used up. Quest item. The original 1.3 game does less than half a point of damage; ASCENT corrects this. |
+| <img src="icons/icon-142.png" alt="Scroll of the Illithids"> | Scroll of the Illithids | Quest item. Using it does nothing. |
+| <img src="icons/icon-141.png" alt="Thief Scroll"> | Thief Scroll | USE: shows a clue. Quest item. The original 1.3 game calls it "thief scroll"; ASCENT corrects the name. |
+
+A quest item cannot be dropped.
 
 Where these numbers come from: [[Sources]].

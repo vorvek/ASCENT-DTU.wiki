@@ -7,23 +7,23 @@
 
 Rings, amulets, cloaks, boots, bracers, gloves and girdles are on [[Magic Items|Magic-Items]].
 
-| Armor | Place | AC bonus | AC alone | F/T/M/C | Value | Notes |
-|---|---|---|---|---|---|---|
-| Leather Armor | body | +2 | 8 | F/T/-/C | 5 |  |
-| Shield | shield | +1 | 9 | F/T/-/C | 20 | The Cloak of Protection does not count. |
-| Chain Mail | body | +5 | 5 | F/-/-/C | 75 | Stops Hide In Shadows, Move Silently, Climb Walls. |
-| Plate Mail | body | +7 | 3 | F/-/-/C | 600 | Stops Hide In Shadows, Move Silently, Climb Walls. |
-| Leather Armor +1 | body | +3 | 7 | F/T/-/C | 1500 | Magic armor: rings of protection and the Cloak of Protection do not count. |
-| Leather Armor +2 | body | +4 | 6 | F/T/-/C | 2000 | Magic armor: rings of protection and the Cloak of Protection do not count. |
-| Chain Mail +1 | body | +6 | 4 | F/-/-/C | 2500 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
-| Chain Mail +2 | body | +7 | 3 | F/-/-/C | 2500 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
-| Plate Mail +1 | body | +8 | 2 | F/-/-/C | 3000 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
-| Plate Mail +2 | body | +9 | 1 | F/-/-/C | 3500 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
-| Plate Mail +3 | body | +10 | 0 | F/-/-/C | 4000 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
-| Shield +1 | shield | +2 | 8 | F/T/-/C | 1000 | The Cloak of Protection does not count. |
-| Shield +2 | shield | +3 | 7 | F/T/-/C | 1500 | The Cloak of Protection does not count. |
-| Boots | boots | +1 | 9 | F/T/M/C | 1 | Boot place. |
-| Gauntlets | gauntlets | +1 | 9 | F/-/-/C | 1 | Gauntlet place. Find/Remove Traps and Open Locks become 0. |
+|   | Armor | Place | AC bonus | AC alone | F/T/M/C | Value | Notes |
+|---|---|---|---|---|---|---|---|
+| <img src="icons/icon-1.png" alt="Leather Armor"> | Leather Armor | body | +2 | 8 | F/T/-/C | 5 |  |
+| <img src="icons/icon-7.png" alt="Shield"> | Shield | shield | +1 | 9 | F/T/-/C | 20 | The Cloak of Protection does not count. With Rulebook items: not for a thief (PHB p. 54). |
+| <img src="icons/icon-2.png" alt="Chain Mail"> | Chain Mail | body | +5 | 5 | F/-/-/C | 75 | Stops Hide In Shadows, Move Silently, Climb Walls. |
+| <img src="icons/icon-3.png" alt="Plate Mail"> | Plate Mail | body | +7 | 3 | F/-/-/C | 600 | Stops Hide In Shadows, Move Silently, Climb Walls. |
+| <img src="icons/icon-4.png" alt="Leather Armor +1"> | Leather Armor +1 | body | +3 | 7 | F/T/-/C | 1500 | Magic armor: rings of protection and the Cloak of Protection do not count. |
+| <img src="icons/icon-4.png" alt="Leather Armor +2"> | Leather Armor +2 | body | +4 | 6 | F/T/-/C | 2000 | Magic armor: rings of protection and the Cloak of Protection do not count. |
+| <img src="icons/icon-5.png" alt="Chain Mail +1"> | Chain Mail +1 | body | +6 | 4 | F/-/-/C | 2500 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
+| <img src="icons/icon-5.png" alt="Chain Mail +2"> | Chain Mail +2 | body | +7 | 3 | F/-/-/C | 2500 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
+| <img src="icons/icon-6.png" alt="Plate Mail +1"> | Plate Mail +1 | body | +8 | 2 | F/-/-/C | 3000 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
+| <img src="icons/icon-6.png" alt="Plate Mail +2"> | Plate Mail +2 | body | +9 | 1 | F/-/-/C | 3500 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
+| <img src="icons/icon-6.png" alt="Plate Mail +3"> | Plate Mail +3 | body | +10 | 0 | F/-/-/C | 4000 | Stops Hide In Shadows, Move Silently, Climb Walls. Magic armor: rings of protection and the Cloak of Protection do not count. |
+| <img src="icons/icon-9.png" alt="Shield +1"> | Shield +1 | shield | +2 | 8 | F/T/-/C | 1000 | The Cloak of Protection does not count. With Rulebook items: not for a thief (PHB p. 54). |
+| <img src="icons/icon-9.png" alt="Shield +2"> | Shield +2 | shield | +3 | 7 | F/T/-/C | 1500 | The Cloak of Protection does not count. With Rulebook items: not for a thief (PHB p. 54). |
+| <img src="icons/icon-156.png" alt="Boots"> | Boots | boots | 0 | 10 | F/T/M/C | 1 | Boot place. No armor class: the boot place counts only magic boots. |
+| <img src="icons/icon-158.png" alt="Gauntlets"> | Gauntlets | gauntlets | +1 | 9 | F/-/-/C | 1 | Gauntlet place. Find/Remove Traps and Open Locks become 0. |
 
 There is no helmet: the paper doll has no place for one.
 

@@ -43,12 +43,14 @@ There is no level limit by race. Every class of every race stops at level 18.
 | A save against Scare (others get none) | elf, half-elf (also any cleric) |
 | Move Silently with no roll and without the thief class (not in chain or plate mail) | elf, drow, halfling |
 | Find/Remove Traps 50% without the thief class | dwarf |
-| The spell and the Ring of Infravision work | human and half-elf only |
-| Finds secret doors while searching (key F) | human 3 in 6, half-elf 5 in 6, elf 5 in 6, drow 5 in 6, dwarf 6 in 6, halfling 3 in 6 |
+| The spell, the potion and the Ring of Infravision are of use | human only |
+| Finds secret doors while searching (key F): one d6 roll for each secret door or wall within 20 ft in front of you | human 3 in 6, half-elf 5 in 6, elf 5 in 6, drow 5 in 6, dwarf 6 in 6, halfling 3 in 6 |
 
 Saving throws have no racial bonus: only the class and the level count.
 
-A half-elf counts as a human for the rules that test for a human (the spell and the Ring of Infravision).
+The search for secret doors works for every race and class, also without the Find/Remove Traps skill, but not while the Find Traps spell is on. Each secret door or wall gets one roll only: a failed roll does not come again, also when you come back to the level.
+
+A half-elf has infravision, as in the AD&D rules. The spell and the Ring of Infravision also give their effect to a half-elf (the game tests for the human kind, and a half-elf is of it), but a half-elf gains nothing from them.
 
 ## Thief skills by race
 
