@@ -1,7 +1,7 @@
 # Weapons
 
 - Damage: the dice plus the bonus. Melee and thrown weapons add the Strength damage. Arrows and bolts add the bonus of the bow or crossbow to the attack and the damage. A critical hit (20) rolls the damage twice. A backstab multiplies it ([[Classes]]). The game has no slashing, piercing or bludgeoning damage and no weapon sizes. Some weapons add fire dice, which fire resistance halves.
-- Speed: the time of a melee swing. Every swing lasts at least 1.0 s, so a faster weapon swings at 1.0 s. For a thrown or missile weapon it is the wait from one shot to the next (the original 1.3 game has no wait: each key press fires; ASCENT corrects this). Haste halves the time, also below 1.0 s, and Slow doubles it. The level and the class do not change it: no character gets more attacks.
+- Speed: the time of a melee swing. Every swing lasts at least 1.0 s, so a faster weapon swings at 1.0 s. For a thrown or missile weapon it is the wait from one shot to the next (the original 1.3 game has no wait: each key press fires; ASCENT corrects this). Haste halves the time, also below 1.0 s, and Slow doubles it. The Short Sword of Quickness and the Short Bow of Speed halve it too, but not again with Haste. The level and the class do not change it: no character gets more attacks.
 - Magic: a creature that resists weapons takes no damage from a weapon that is not magic.
 - F/T/M/C: the classes that may use it ([[Classes]]).
 - Value: the base price in gold. -: the item has no price.
@@ -39,7 +39,7 @@
 | <img src="icons/icon-30.png" alt="Short Sword"> | Short Sword | 1d6 | 0 | no | 1.0 s | F/T/-/- | 10 |  |
 | <img src="icons/icon-31.png" alt="Short Sword +1"> | Short Sword +1 | 1d6+1 | +1 | yes | 1.0 s | F/T/-/- | 1200 |  |
 | <img src="icons/icon-31.png" alt="Short Sword +2"> | Short Sword +2 | 1d6+2 | +2 | yes | 1.0 s | F/T/-/- | 2400 |  |
-| <img src="icons/icon-52.png" alt="Short Sword of Quickness"> | Short Sword of Quickness | 1d6+2 | +2 | yes | 1.0 s | F/T/-/- | 8000 | Haste while it is in the hand: a swing of 0.5 s, and you move twice as fast. The original 1.3 game gives it no power; ASCENT corrects this. |
+| <img src="icons/icon-52.png" alt="Short Sword of Quickness"> | Short Sword of Quickness | 1d6+2 | +2 | yes | 0.5 s | F/T/-/- | 8000 | Attacks twice as fast while it is in the hand: a swing of 0.5 s. It is no Haste: you do not move faster, and with Haste the swing stays 0.5 s. The original 1.3 game gives it no power; ASCENT corrects this. |
 | <img src="icons/icon-18.png" alt="Sword of W&#x27;hin"> | Sword of W'hin | 5d50 | 0 | no | 1.0 s | F/-/-/- | 0 | Armor class -9 while in the hand. In the hand: Chill Touch, Resist Fire, Feather Fall, Free Action, Jump, Detect Magic, Haste, Improved Invisibility and Infravision with no end, and Find/Remove Traps and Climb Walls 95%. |
 | <img src="icons/icon-36.png" alt="Warhammer"> | Warhammer | 1d4+1 | 0 | no | 1.5 s | F/-/-/C | 2 |  |
 | <img src="icons/icon-37.png" alt="Warhammer +1"> | Warhammer +1 | 1d4+2 | +1 | yes | 1.5 s | F/-/-/C | 1200 |  |
@@ -92,7 +92,7 @@ Worn in the bow or crossbow place of the paper doll. The bonus is added to the a
 | <img src="icons/icon-27.png" alt="Crossbow +1"> | Crossbow +1 | crossbow | +1 | F/-/-/- | 2000 |  |
 | <img src="icons/icon-27.png" alt="Crossbow +2"> | Crossbow +2 | crossbow | +2 | F/-/-/- | 4000 |  |
 | <img src="icons/icon-27.png" alt="Crossbow +3"> | Crossbow +3 | crossbow | +3 | F/-/-/- | 6000 |  |
-| <img src="icons/icon-20.png" alt="Short Bow of Speed"> | Short Bow of Speed | bow | +2 | F/T/-/- | 4500 | Haste while it is in the bow slot: half the wait between arrows, and you move twice as fast. The original 1.3 game gives it no power; ASCENT corrects this. |
+| <img src="icons/icon-20.png" alt="Short Bow of Speed"> | Short Bow of Speed | bow | +2 | F/T/-/- | 4500 | Shoots twice as fast while it is in the bow slot: half the wait between arrows. It is no Haste: you do not move faster, and with Haste the wait is not halved again. The original 1.3 game gives it no power; ASCENT corrects this. |
 
 ## Differs from the manual
 

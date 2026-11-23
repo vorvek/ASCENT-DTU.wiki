@@ -94,11 +94,11 @@ Damage and classes: [[Weapons]].
 |---|---|---|
 | <img src="icons/icon-41.png" alt="Drowslayer"> | Drowslayer | In the hand, a quest script runs when you use it, attack with it, try to drop it or go to another level. It can refuse to be dropped: on d18 above your Intelligence or d7 above your first class level. USE, for a Lawful Good character: Continual Light around you, Free Action and Protection From Evil, unless the quest has stopped it. |
 | <img src="icons/icon-18.png" alt="Sword of W&#x27;hin"> | Sword of W'hin | In the hand: Chill Touch, Resist Fire, Feather Fall, Free Action, Jump, Detect Magic, Haste, Improved Invisibility and Infravision with no end, and Find/Remove Traps and Climb Walls 95%. |
-| <img src="icons/icon-52.png" alt="Short Sword of Quickness"> | Short Sword of Quickness | Haste while it is in the hand: a swing of 0.5 s, and you move twice as fast. The original 1.3 game gives it no power; ASCENT corrects this. |
+| <img src="icons/icon-52.png" alt="Short Sword of Quickness"> | Short Sword of Quickness | Attacks twice as fast while it is in the hand: a swing of 0.5 s. It is no Haste: you do not move faster, and with Haste the swing stays 0.5 s. The original 1.3 game gives it no power; ASCENT corrects this. |
 | <img src="icons/icon-45.png" alt="Mace of Disruption"> | Mace of Disruption | Against undead: double damage on d100 <= 5 x (level of the undead - 4); otherwise the undead is destroyed. |
 | <img src="icons/icon-42.png" alt="Flame Tongue"> | Flame Tongue | +2 to hit and +2 fire damage against a regenerating target, +4 and +4 against undead. |
 | <img src="icons/icon-33.png" alt="Dagger of Impaling"> | Dagger of Impaling | A backstab with a hit roll of 19 or 20 does +3 to 6 damage. |
-| <img src="icons/icon-20.png" alt="Short Bow of Speed"> | Short Bow of Speed | A bow with +2 to hit and damage. Haste while it is in the bow slot: half the wait between arrows, and you move twice as fast. The original 1.3 game gives it no power; ASCENT corrects this. |
+| <img src="icons/icon-20.png" alt="Short Bow of Speed"> | Short Bow of Speed | A bow with +2 to hit and damage. Shoots twice as fast while it is in the bow slot: half the wait between arrows. It is no Haste: you do not move faster, and with Haste the wait is not halved again. The original 1.3 game gives it no power; ASCENT corrects this. |
 
 ## Other items with a use
 
