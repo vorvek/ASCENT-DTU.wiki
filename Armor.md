@@ -1,6 +1,6 @@
 # Armor
 
-- Armor class starts at 10. Each worn item lowers it by its AC bonus. Then come the spell limits (Armor 6, Shield 3, Magical Vestment), Slow +4, the Dexterity adjustment and Invulnerability -2. The result stays within -10 to 10.
+- Armor class starts at 10. Each worn item lowers it by its AC bonus. Then come the spell limits (Armor 6, Shield 4 against melee and 2 against missiles, Magical Vestment), Slow +4, the Dexterity adjustment and Invulnerability -2. The result stays within -10 to 10.
 - AC alone: your armor class with only this item and Dexterity 7 to 14.
 - Mage spells: a mage cannot cast a mage spell while wearing any item on this page except boots and gauntlets.
 - F/T/M/C: the classes that may wear it ([[Classes]]).

@@ -13,7 +13,7 @@ The game shows no description of an item. This page says what each one does. A w
 | <img src="icons/icon-138.png" alt="Ring of Protection +2"> | Ring of Protection +2 | +2 | F/T/M/C | 3000 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
 | <img src="icons/icon-138.png" alt="Ring of Protection +1"> | Ring of Protection +1 | +1 | F/T/M/C | 1500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
 | <img src="icons/icon-138.png" alt="Ring of Protection +3"> | Ring of Protection +3 | +3 | F/T/M/C | 4500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| <img src="icons/icon-138.png" alt="Ring of Armoring"> | Ring of Armoring | 0 | F/T/M/C | 10000 | For a mage (also of two classes): the spells Armor, Shield and Magical Vestment on you give an armor class 1 better than their limit (Armor 5, Shield 2). No effect for other classes or without these spells. The original 1.3 game calls it "Armoring"; ASCENT corrects the name. |
+| <img src="icons/icon-138.png" alt="Ring of Armoring"> | Ring of Armoring | 0 | F/T/M/C | 10000 | For a mage (also of two classes): the spells Armor, Shield and Magical Vestment on you give an armor class 1 better than their limit (Armor 5, Shield 3 against melee and 1 against missiles). No effect for other classes or without these spells. The original 1.3 game calls it "Armoring"; ASCENT corrects the name. |
 | <img src="icons/icon-138.png" alt="Ring of Coolness"> | Ring of Coolness | 0 | F/T/M/C | 1000 | Resist Fire while worn: fire damage halved. |
 | <img src="icons/icon-138.png" alt="Ring of Feather Fall"> | Ring of Feather Fall | 0 | F/T/M/C | 1500 | Feather Fall while worn. |
 | <img src="icons/icon-138.png" alt="Ring of Flying"> | Ring of Flying | 0 | F/T/M/C | 8000 | Fly while worn. |
@@ -37,7 +37,7 @@ You can wear two rings.
 | <img src="icons/icon-148.png" alt="Amulet of Protection +3"> | Amulet of Protection +3 | +3 | F/T/M/C | 4500 | AC only. |
 | <img src="icons/icon-148.png" alt="Amulet of Protection +4"> | Amulet of Protection +4 | +4 | F/T/M/C | 6000 | AC only. |
 | <img src="icons/icon-148.png" alt="Amulet of Protection +5"> | Amulet of Protection +5 | +5 | F/T/M/C | 7500 | AC only. |
-| <img src="icons/icon-148.png" alt="Amulet of Shield"> | Amulet of Shield | 0 | F/T/M/C | 1500 | Shield while worn: armor class at most 3, no damage from Magic Missile. Its own armor class value does not count. |
+| <img src="icons/icon-148.png" alt="Amulet of Shield"> | Amulet of Shield | 0 | F/T/M/C | 1500 | Shield while worn: armor class 4 against melee weapons and 2 against missiles (3 against both in the original 1.3 game), no damage from Magic Missile. Its own armor class value does not count. |
 | <img src="icons/icon-149.png" alt="Spider Amulet"> | Spider Amulet | 0 | F/T/M/C | - | Quest item. No other effect. |
 
 ## Cloaks

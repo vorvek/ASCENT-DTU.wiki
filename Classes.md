@@ -207,7 +207,7 @@ A new thief starts with Hide In Shadows 5%, Move Silently 10%, Open Locks 10%, F
 
 A skill roll succeeds when d100 <= the skill.
 
-Skill points: Mirt, at the Yawning Portal, gives a thief 20 skill points for each thief level gained since the last visit, and 20 more at the first visit. Each point raises one skill by 1%, up to 95%. One skill can take at most half of the points of a visit. The screen closes with Escape only when the points are spent or no skill can take more; points that no skill can take are lost. If you answer No, Mirt offers the same points at the next talk.
+Skill points: a new thief has 60 skill points (Player's Handbook). Mirt, at the Yawning Portal, lets you spend them, and adds 30 for each thief level gained since the last visit. In the original 1.3 game Mirt gives 20 for each level, and 20 more at the first visit, and replaces the points you have (the first visit at level 1 gives 40). Each point raises one skill by 1%, up to 95%. One skill can take at most half of the points of a visit. The screen closes with Escape only when the points are spent or no skill can take more; points that no skill can take are lost. If you answer No, Mirt offers the same points at the next talk.
 
 | Item or effect | Change |
 |---|---|
@@ -226,7 +226,7 @@ Skill points: Mirt, at the Yawning Portal, gives a thief 20 skill points for eac
 - Find/Remove Traps (key F): search mode, movement at a third of the speed. One find roll for each trap and level; then you choose to remove it. A failed removal on d100 >= 96 sets the trap off.
 - Move Silently (key M) and Hide In Shadows (a roll each time you stop): creatures do not notice you. An attack ends hiding.
 - Climb Walls: the Activate key at a wall, with no weapon in the hand. A failed roll is a slip.
-- Backstab: a melee attack while Move Silently is on, on a humanoid creature, while no creature watches you: +4 to hit, damage x2 at levels 1 to 4, x3 at 5 to 8, x4 at 9 to 12, x5 at 13 to 16, x6 at 17 and 18. The Dagger of Impaling adds 3 to 6 on a roll of 19 or 20.
+- Backstab: a melee attack from behind a humanoid creature while Move Silently is on, while no creature that can see you watches you: +4 to hit, damage x2 at levels 1 to 4, x3 at 5 to 8, x4 at 9 to 12, x5 at 13 to 16, x6 at 17 and 18. The Dagger of Impaling adds 3 to 6 on a roll of 19 or 20.
 
 ## Turn undead
 

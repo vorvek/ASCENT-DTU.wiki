@@ -277,6 +277,7 @@ ASCENT corrects these defects of 1.3 that change the rules of these pages. Each 
 | Dtu_fix_market_sell_count | none | A sale adds the number sold to the stock of the market; 1.3 adds the number that you had. |
 | Dtu_fix_item_names | -origitems | Items with a wrong name show the right one: the Cloak of Lathander (1.3: Lathandar), the Ring of Armoring and three more. |
 | Dtu_rulebook_items (off by default) | -rulebookitems turns it on; -norulebookitems, -origitems and -noimprovements turn it off | The setting Rulebook items: some item values and class limits of the AD&D 2nd edition rulebooks. |
+| Dtu_max_hp_level_up (off by default) | -maxhplevelup turns it on; -nomaxhplevelup turns it off | The setting Maximum HP on level up: a level that rolls its hit die gets the full die (the constitution bonus and the half for two classes stay). |
 
 ## Spell line values the game does not use
 
