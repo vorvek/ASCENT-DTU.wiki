@@ -1,6 +1,6 @@
 # Weapons
 
-- Damage: the dice plus the bonus. Melee and thrown weapons add the Strength damage. Arrows and bolts add the bonus of the bow or crossbow to the attack and the damage. A critical hit (20) rolls the damage twice. A backstab multiplies it ([[Classes]]). The game has no slashing, piercing or bludgeoning damage and no weapon sizes. Some weapons add fire dice, which fire resistance halves.
+- Damage: the dice plus the bonus. Melee and thrown weapons add the Strength damage. Arrows and bolts add the bonus of the bow or crossbow to the attack and the damage. ASCENT-DTU, with the setting "New gear": the bonuses to hit of the bow and the arrow add, and for the damage only the larger of the two counts ([[New gear|New-Gear#bows-and-arrows]]). A critical hit (20) rolls the damage twice. A backstab multiplies it ([[Classes]]). The game has no slashing, piercing or bludgeoning damage and no weapon sizes. Some weapons add fire dice, which fire resistance halves.
 - Speed: the time of a melee swing. Every swing lasts at least 1.0 s, so a faster weapon swings at 1.0 s. For a thrown or missile weapon it is the wait from one shot to the next (the original 1.3 game has no wait: each key press fires; ASCENT corrects this). Haste halves the time, also below 1.0 s, and Slow doubles it. The Short Sword of Quickness and the Short Bow of Speed halve it too, but not again with Haste. The level and the class do not change it: no character gets more attacks.
 - Magic: a creature that resists weapons takes no damage from a weapon that is not magic.
 - F/T/M/C: the classes that may use it ([[Classes]]).
@@ -77,7 +77,7 @@ An arrow needs a bow and a bolt needs a crossbow. The Flame Arrow needs neither.
 
 ## Bows and crossbows
 
-Worn in the bow or crossbow place of the paper doll. The bonus is added to the attack and the damage of the missile.
+Worn in the bow or crossbow place of the paper doll. The bonus is added to the attack and the damage of the missile. ASCENT-DTU, with the setting "New gear": the bonus adds to the attack; for the damage the larger of the bonus of the bow and of the arrow counts. The Arrows +1 and +2 then have +1 and +2 to hit too, and the market sells magic arrows ([[New gear|New-Gear#bows-and-arrows]]).
 
 |   | Launcher | Kind | To hit and damage | F/T/M/C | Value | Notes |
 |---|---|---|---|---|---|---|

@@ -65,12 +65,14 @@ The original game has rules for these magic items but never gives them to you. T
 | <img src="icons/icon-138.png" alt="Ring of Quickness"> | Ring of Quickness | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | 1 | 3000 |
 | <img src="icons/icon-145.png" alt="Wand of Confusion"> | Wand of Confusion | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | 1 | 3000 |
 | <img src="icons/icon-92.png" alt="Scroll of Dispel Magic"> | Scroll of Dispel Magic | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | 3 | 600 |
+| <img src="icons/icon-29.png" alt="Bolt +1"> | Bolt +1 | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | many | 300 |
 | <img src="icons/icon-138.png" alt="Ring of Free Action"> | Ring of Free Action | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 2500 |
 | <img src="icons/icon-148.png" alt="Amulet of Protection +3"> | Amulet of Protection +3 | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 4500 |
 | <img src="icons/icon-151.png" alt="Chameleon Cloak"> | Chameleon Cloak | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 4500 |
 | <img src="icons/icon-138.png" alt="Ring of Protection +3"> | Ring of Protection +3 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 1 | 4500 |
 | <img src="icons/icon-27.png" alt="Crossbow +3"> | Crossbow +3 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 1 | 6000 |
 | <img src="icons/icon-92.png" alt="Scroll of Dispel Magic"> | Scroll of Dispel Magic | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 3 | 600 |
+| <img src="icons/icon-29.png" alt="Bolt +2"> | Bolt +2 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | many | 300 |
 | <img src="icons/icon-148.png" alt="Amulet of Protection +4"> | Amulet of Protection +4 | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
 | <img src="icons/icon-151.png" alt="Cloak of Elvenkind"> | Cloak of Elvenkind | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
 | <img src="icons/icon-151.png" alt="Elven Cloak"> | Elven Cloak | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
@@ -80,18 +82,42 @@ A scroll is read by a character of its class: the Scroll of Dispel Magic by a ma
 
 ## The market of Waterdeep
 
-Each reward of Khelben adds goods to the market. The setting adds these to the goods of the original game.
+Each reward of Khelben adds goods to the market. The setting adds these to the goods of the original game. "Many": the market has no limit of that good from then on.
 
 | When | New goods |
 |---|---|
 | when Khelben sends you after the Shadow Thieves (after the Spider Piece of the crypts) | Gloves of the Archer, Wand of Sleep |
-| when Khelben sends you to the tombs of Mulhorand (after the Shadow Thieves) | Club +1, Dart +1, Ring of Coolness, Ring of Infravision, Potion of Invisibility, Poshun uv Hil Gient Inteljuns, Wand of Paralyzation (with the class gear, below) |
-| when Khelben sends you to the mine (after the Scarab Beetle of the tombs) | Wand of Slow, Dart +2, Bolt +2, Glim-Gauntlet, Wand of Magic Detection, Potion of Anti-Magic |
-| when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | Boots of Free Action, Cloak of Fire Resistance, Wand of Hold Undead, Ring of Quickness, Wand of Confusion, Scroll of Dispel Magic, Wand of Lightning Bolts (with the class gear, below) |
-| when Khelben sends you to the drow city (after the temple of Clangeddin) | Ring of Free Action, Amulet of Protection +3, Chameleon Cloak |
-| when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | Mirror Shield, Rod of Minute Meteors, Ring of Protection +3, Crossbow +3, Scroll of Dispel Magic |
-| when Khelben sends you to the beholder caves (after the illithids) | Rod of Dispel Magic, Flame Tongue, Amulet of Protection +4, Cloak of Elvenkind, Elven Cloak, Assassin's Dagger +3 |
-| when Khelben sends you to Ibbalar (after the Crystal Rose and the Madlands) | Ring of Regeneration, Boots of Levitation |
+| when Khelben sends you to the tombs of Mulhorand (after the Shadow Thieves) | Club +1, Dart +1, Ring of Coolness, Ring of Infravision, Potion of Invisibility, Poshun uv Hil Gient Inteljuns, Arrows +1, Wand of Paralyzation (with the class gear, below) |
+| when Khelben sends you to the mine (after the Scarab Beetle of the tombs) | Wand of Slow, Dart +2, Bolt +2, Glim-Gauntlet, Wand of Magic Detection, Potion of Anti-Magic, Fire Arrows |
+| when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | Boots of Free Action, Cloak of Fire Resistance, Wand of Hold Undead, Ring of Quickness, Wand of Confusion, Scroll of Dispel Magic, Arrows +2, Arrows +1 (now many: no limit), Bolt +1 (now many: no limit), Wand of Lightning Bolts (with the class gear, below) |
+| when Khelben sends you to the drow city (after the temple of Clangeddin) | Ring of Free Action, Amulet of Protection +3, Chameleon Cloak, Fire Arrows (now many: no limit), Acid Arrows |
+| when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | Mirror Shield, Rod of Minute Meteors, Ring of Protection +3, Crossbow +3, Scroll of Dispel Magic, Arrows +3, Arrows +2 (now many: no limit), Bolt +2 (now many: no limit) |
+| when Khelben sends you to the beholder caves (after the illithids) | Rod of Dispel Magic, Flame Tongue, Amulet of Protection +4, Cloak of Elvenkind, Elven Cloak, Assassin's Dagger +3, Acid Arrows (now many: no limit), Dispelling Arrows |
+| when Khelben sends you to Ibbalar (after the Crystal Rose and the Madlands) | Ring of Regeneration, Boots of Levitation, Arrows +3 (now many: no limit), Dispelling Arrows |
+
+## Bows and arrows
+
+With the setting the bows and arrows have the rule of ASCENT-DTU:
+
+- To hit: the bonus of the bow and the bonus of the arrow add. The Arrows +1 and +2 of the original game get their +1 and +2 to hit (the original game gives them none; the setting "Rulebook items" gives the same values, and they never add twice).
+- Damage: the larger of the damage bonus of the bow and the damage bonus of the arrow counts; they do not add. A Short Bow of Speed (+2) with plain arrows: +2 to hit, +2 damage. With Arrows +3: +5 to hit, +3 damage.
+- Crossbows and bolts the same way. A thrown weapon keeps the rule of the original game.
+- Magic: every arrow but the plain Arrow is magic and hurts a creature that only magic weapons hurt. The game knows only magic or not; the plus in the table is what the arrow counts as.
+- The original game adds the bonus of the bow to the attack and the damage, and the damage bonus of the arrow too (a Short Bow +2 with Arrows +2: +2 to hit and +4 damage).
+
+In the market a tier comes in a number; when the next tier comes, the one before has no limit ("many"). The Dispelling Arrows never do.
+
+|   | Arrows | Damage and effect | Counts as | Value | In the market |
+|---|---|---|---|---|---|
+| <img src="icons/icon-12.png" alt="Arrows +1"> | Arrows +1 | +1 to hit and damage | +1 | 25 | 50 when Khelben sends you to the tombs of Mulhorand (after the Shadow Thieves); many when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) |
+| <img src="icons/icon-12.png" alt="Arrows +2"> | Arrows +2 | +2 to hit and damage | +2 | 60 | 50 when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine); many when Khelben sends you after the Spider Piece of the drow (after the first drow mission) |
+| <img src="icons/icon-204.png" alt="Arrows +3"> | Arrows +3 | +3 to hit and damage | +3 | 150 | 50 when Khelben sends you after the Spider Piece of the drow (after the first drow mission); many when Khelben sends you to Ibbalar (after the Crystal Rose and the Madlands) |
+| <img src="icons/icon-205.png" alt="Fire Arrows"> | Fire Arrows | 1d6 and 1d6 fire. Fire resistance halves the fire, and the fire stops the regeneration of a troll | +1 | 60 | 20 when Khelben sends you to the mine (after the Scarab Beetle of the tombs); many when Khelben sends you to the drow city (after the temple of Clangeddin) |
+| <img src="icons/icon-206.png" alt="Acid Arrows"> | Acid Arrows | 1d6 and 1d6 acid. The acid stops the regeneration of a troll | +1 | 80 | 20 when Khelben sends you to the drow city (after the temple of Clangeddin); many when Khelben sends you to the beholder caves (after the illithids) |
+| <img src="icons/icon-207.png" alt="Dispelling Arrows"> | Dispelling Arrows | 1d6. A hit casts Dispel Magic on the creature: all its spell effects end, with no save. The arrow is an attack: the creature turns hostile | +3 | 500 | 10 when Khelben sends you to the beholder caves (after the illithids); 10 when Khelben sends you to Ibbalar (after the Crystal Rose and the Madlands) |
+
+- The Venom Arrows (single class thieves, [[New gear|New-Gear#gear-for-single-class-mages-and-thieves]]): a plain arrow whose hit poisons; magic, counts as +1, no bonus.
+- The Short Bow of Lightning +3 (single class thieves, Mirt): +3 to hit and no damage bonus of its own, so an arrow does its own damage bonus; each arrow shot from it deals 2d4 electric damage more on a hit (none to a creature immune to electricity).
 
 ## Gold and gems
 
@@ -155,8 +181,8 @@ The setting "Gear for single class mages and thieves" (Improvements menu, on by 
 | Aleena Paladinstar | 3 scrolls of Lightning Bolt (if you know the spell) | 1500 | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) |
 | Aleena Paladinstar | Pearl of Power I, II, III | 2500, 6000, 12000 | I: when Khelben sends you after the Shadow Thieves (after the Spider Piece of the crypts); II: when Khelben sends you to the mine (after the Scarab Beetle of the tombs); III: when Khelben sends you after the Spider Piece of the drow (after the first drow mission) |
 | Aleena Paladinstar | Bracers of Defense AC2 | 5000 | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) |
-| Nalbas Oddpepper | Short Bow and 16 Poisoned Arrows | 300 | the first talk |
-| Nalbas Oddpepper | 8 more Poisoned Arrows | 160 | after the bow |
+| Nalbas Oddpepper | Short Bow and 16 Venom Arrows | 300 | the first talk |
+| Nalbas Oddpepper | 8 more Venom Arrows | 160 | after the bow |
 | Nalbas Oddpepper | Potion of Invisibility (three in all, each) | 400 | when Khelben sends you to the tombs of Mulhorand (after the Shadow Thieves) |
 | Mirt the Merchant | Leather Armor +2 | 2000 | when Khelben sends you after the Shadow Thieves (after the Spider Piece of the crypts) |
 | Mirt the Merchant | Master Lockpicks | 600 | when Khelben sends you after the Shadow Thieves (after the Spider Piece of the crypts) |
@@ -164,8 +190,12 @@ The setting "Gear for single class mages and thieves" (Improvements menu, on by 
 | Mirt the Merchant | Bracers of Archery | 7500 | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) |
 | Mirt the Merchant | Short Sword of Quickness | 4500 | when Khelben sends you to the drow city (after the temple of Clangeddin) |
 | Mirt the Merchant | Girdle of Hill Giant Strength | 6000 | when Khelben sends you to the drow city (after the temple of Clangeddin) |
+| Mirt the Merchant | 20 Venom Arrows (as often as you like) | 400 | when Khelben sends you after the Shadow Thieves (after the Spider Piece of the crypts) |
+| Mirt the Merchant | Short Bow of Lightning +3 | 15000 | when Khelben sends you to the beholder caves (after the illithids) |
 
-- Poisoned Arrow: an Arrow (1d6) whose hit poisons a creature that fails a save against poison: 1 hit point each second for 15 seconds. Undead and extraplanar creatures are immune.
+- Venom Arrows: an Arrow (1d6) whose hit poisons a creature that fails a save against poison: 1 hit point each second for 15 seconds. Undead and extraplanar creatures are immune. Magic: it hurts what a +1 weapon hurts, with no bonus. Nalbas and Mirt sell them.
+- Short Bow of Lightning +3: +3 to hit and no damage bonus of its own; each arrow shot from it deals 2d4 electric damage more on a hit ([[New gear|New-Gear#bows-and-arrows]]).
+- Only a single class thief gets the Short Bow of Lightning +3, the Venom Arrows and the Bracers of Archery. The magic arrows of the market are for every character.
 - Pearl of Power I to III: use it (the item list or a hot key) to get back one spent mage spell slot of spell level 1, 2 or 3. Once in each dungeon level; it is ready again at the next level and after a rest. A saved game keeps its state.
 - Boots of Elvenkind: Move Silently 95 while worn.
 - Bracers of Archery: +2 to hit with arrows and bolts. They take the gauntlet place, so they never add to the Gloves of the Archer.
