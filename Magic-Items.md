@@ -10,9 +10,9 @@ The game shows no description of an item. This page says what each one does. A w
 
 |   | Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|---|
-| <img src="icons/icon-138.png" alt="Ring of Protection +2"> | Ring of Protection +2 | +2 | F/T/M/C | 3000 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| <img src="icons/icon-138.png" alt="Ring of Protection +1"> | Ring of Protection +1 | +1 | F/T/M/C | 1500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
-| <img src="icons/icon-138.png" alt="Ring of Protection +3"> | Ring of Protection +3 | +3 | F/T/M/C | 4500 | Counts only without magic armor or bracers. Of two of these rings only the better counts. |
+| <img src="icons/icon-138.png" alt="Ring of Protection +2"> | Ring of Protection +2 | +2 | F/T/M/C | 3000 | Only the highest magic protection bonus counts: of the magic of the armor, the best of these rings and a Cloak or Amulet of Protection. Of two of these rings only the better counts. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-138.png" alt="Ring of Protection +1"> | Ring of Protection +1 | +1 | F/T/M/C | 1500 | Only the highest magic protection bonus counts: of the magic of the armor, the best of these rings and a Cloak or Amulet of Protection. Of two of these rings only the better counts. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-138.png" alt="Ring of Protection +3"> | Ring of Protection +3 | +3 | F/T/M/C | 4500 | Only the highest magic protection bonus counts: of the magic of the armor, the best of these rings and a Cloak or Amulet of Protection. Of two of these rings only the better counts. The bonus also makes the saving throws better (the best protection item). |
 | <img src="icons/icon-138.png" alt="Ring of Armoring"> | Ring of Armoring | 0 | F/T/M/C | 10000 | For a mage (also of two classes): the spells Armor, Shield and Magical Vestment on you give an armor class 1 better than their limit (Armor 5, Shield 3 against melee and 1 against missiles). No effect for other classes or without these spells. The original 1.3 game calls it "Armoring"; ASCENT corrects the name. |
 | <img src="icons/icon-138.png" alt="Ring of Coolness"> | Ring of Coolness | 0 | F/T/M/C | 1000 | Resist Fire while worn: fire damage halved. |
 | <img src="icons/icon-138.png" alt="Ring of Feather Fall"> | Ring of Feather Fall | 0 | F/T/M/C | 1500 | Feather Fall while worn. |
@@ -25,6 +25,7 @@ The game shows no description of an item. This page says what each one does. A w
 | <img src="icons/icon-138.png" alt="Ring of Quickness"> | Ring of Quickness | 0 | F/T/M/C | 3000 | Haste while worn. |
 | <img src="icons/icon-138.png" alt="Ring of Strength"> | Ring of Strength | 0 | F/T/M/C | 1500 | Strength 18/00 while worn, also if yours is higher. |
 | <img src="icons/icon-138.png" alt="Ring of Wizardry"> | Ring of Wizardry | 0 | -/-/M/- | 32000 | Doubles your mage spell slots of levels 1 to 3. The original 1.3 game doubles them again at each change of equipment and halves them once when you take it off; ASCENT corrects this and doubles them once. |
+| <img src="icons/icon-138.png" alt="Ring of Regeneration"> | Ring of Regeneration | 0 | F/T/M/C | 15000 | Heals 1 hit point each 60 seconds while worn. New in ASCENT-DTU: [[New-Gear]]. |
 
 You can wear two rings.
 
@@ -32,11 +33,11 @@ You can wear two rings.
 
 |   | Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|---|
-| <img src="icons/icon-148.png" alt="Amulet of Protection +1"> | Amulet of Protection +1 | +1 | F/T/M/C | 1500 | AC only. |
-| <img src="icons/icon-148.png" alt="Amulet of Protection +2"> | Amulet of Protection +2 | +2 | F/T/M/C | 3000 | AC only. |
-| <img src="icons/icon-148.png" alt="Amulet of Protection +3"> | Amulet of Protection +3 | +3 | F/T/M/C | 4500 | AC only. |
-| <img src="icons/icon-148.png" alt="Amulet of Protection +4"> | Amulet of Protection +4 | +4 | F/T/M/C | 6000 | AC only. |
-| <img src="icons/icon-148.png" alt="Amulet of Protection +5"> | Amulet of Protection +5 | +5 | F/T/M/C | 7500 | AC only. |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +1"> | Amulet of Protection +1 | +1 | F/T/M/C | 1500 | Only the highest magic protection bonus counts: of the magic of the armor, this amulet and a Ring or Cloak of Protection. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +2"> | Amulet of Protection +2 | +2 | F/T/M/C | 3000 | Only the highest magic protection bonus counts: of the magic of the armor, this amulet and a Ring or Cloak of Protection. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +3"> | Amulet of Protection +3 | +3 | F/T/M/C | 4500 | Only the highest magic protection bonus counts: of the magic of the armor, this amulet and a Ring or Cloak of Protection. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +4"> | Amulet of Protection +4 | +4 | F/T/M/C | 6000 | Only the highest magic protection bonus counts: of the magic of the armor, this amulet and a Ring or Cloak of Protection. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +5"> | Amulet of Protection +5 | +5 | F/T/M/C | 7500 | Only the highest magic protection bonus counts: of the magic of the armor, this amulet and a Ring or Cloak of Protection. The bonus also makes the saving throws better (the best protection item). |
 | <img src="icons/icon-148.png" alt="Amulet of Shield"> | Amulet of Shield | 0 | F/T/M/C | 1500 | Shield while worn: armor class 4 against melee weapons and 2 against missiles (3 against both in the original 1.3 game), no damage from Magic Missile. Its own armor class value does not count. |
 | <img src="icons/icon-149.png" alt="Spider Amulet"> | Spider Amulet | 0 | F/T/M/C | - | Quest item. No other effect. |
 
@@ -48,9 +49,11 @@ You can wear two rings.
 | <img src="icons/icon-151.png" alt="Chameleon Cloak"> | Chameleon Cloak | 0 | F/T/M/C | 4500 | Improved Invisibility while worn. |
 | <img src="icons/icon-151.png" alt="Cloak of Lathander"> | Cloak of Lathander | 0 | F/T/M/C | 17500 | Worn: key T turns undead as a cleric of level 7, for any class. USE: Continual Light around you. The original 1.3 game calls it "Cloak of Lathandar"; ASCENT corrects the name. |
 | <img src="icons/icon-151.png" alt="Elven Cloak"> | Elven Cloak | +1 | F/T/M/C | 6000 | Invisibility while worn. It ends when you attack and comes back at the next change of equipment. |
-| <img src="icons/icon-151.png" alt="Cloak of Protection +1"> | Cloak of Protection +1 | +1 | F/T/M/C | 10000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
-| <img src="icons/icon-151.png" alt="Cloak of Protection +2"> | Cloak of Protection +2 | +2 | F/T/M/C | 20000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
-| <img src="icons/icon-151.png" alt="Cloak of Protection +3"> | Cloak of Protection +3 | +3 | F/T/M/C | 30000 | Counts only with no shield, no magic armor or bracers, and no chain or plate mail. |
+| <img src="icons/icon-151.png" alt="Cloak of Protection +1"> | Cloak of Protection +1 | +1 | F/T/M/C | 10000 | Counts with any armor, shield or bracers. Only the highest magic protection bonus counts: of the magic of the armor, a Ring or Amulet of Protection and this cloak. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-151.png" alt="Cloak of Protection +2"> | Cloak of Protection +2 | +2 | F/T/M/C | 20000 | Counts with any armor, shield or bracers. Only the highest magic protection bonus counts: of the magic of the armor, a Ring or Amulet of Protection and this cloak. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-151.png" alt="Cloak of Protection +3"> | Cloak of Protection +3 | +3 | F/T/M/C | 30000 | Counts with any armor, shield or bracers. Only the highest magic protection bonus counts: of the magic of the armor, a Ring or Amulet of Protection and this cloak. The bonus also makes the saving throws better (the best protection item). |
+| <img src="icons/icon-151.png" alt="Cloak of Fire Resistance"> | Cloak of Fire Resistance | 0 | F/T/M/C | 3000 | Resist Fire while worn: fire damage to you is halved. New in ASCENT-DTU: [[New-Gear]]. |
+| <img src="icons/icon-151.png" alt="Cloak of Displacement"> | Cloak of Displacement | 0 | F/T/M/C | 18000 | You seem to stand beside your true place: the first weapon attack that would hit you misses (arrows and bolts too, not spells). The cloak is ready again 30 seconds later and shimmers to tell you. New in ASCENT-DTU: [[New-Gear]]. |
 | <img src="icons/icon-150.png" alt="Cloak"> | Cloak | 0 | F/T/M/C | 1 | A plain cloak. No effect. |
 
 ## Boots
@@ -61,6 +64,7 @@ You can wear two rings.
 | <img src="icons/icon-157.png" alt="Boots of Feather Falling"> | Boots of Feather Falling | 0 | F/T/M/C | 7000 | Feather Fall while worn. |
 | <img src="icons/icon-157.png" alt="Boots of Levitation"> | Boots of Levitation | 0 | F/T/M/C | 15000 | Levitate while worn. You cannot cast spells while you levitate. |
 | <img src="icons/icon-157.png" alt="Boots of Speed"> | Boots of Speed | 0 | F/T/M/C | 20000 | Haste while worn. |
+| <img src="icons/icon-157.png" alt="Boots of Free Action"> | Boots of Free Action | 0 | F/T/M/C | 3500 | Free Action while worn: Hold Person, Hold Undead and the stun of Color Spray do not work on you, and nothing slows your movement. New in ASCENT-DTU: [[New-Gear]]. |
 
 ## Gauntlets and gloves
 
@@ -69,21 +73,24 @@ You can wear two rings.
 | <img src="icons/icon-198.png" alt="Gauntlets of Dexterity"> | Gauntlets of Dexterity | +1 | F/T/M/C | 10000 | Dexterity +4 (Dexterity 6 or less), +2 (7 to 13) or +1 (14 to 19). Open Locks +10% for a thief; for any other class Open Locks becomes 37%. |
 | <img src="icons/icon-160.png" alt="Glim-Gauntlet"> | Glim-Gauntlet | +1 | F/T/M/C | 1500 | Detect Magic while worn. It gives no light. |
 | <img src="icons/icon-159.png" alt="Gauntlets of Ogre Power"> | Gauntlets of Ogre Power | +1 | F/T/-/C | 10000 | Strength 18/00 while worn. |
+| <img src="icons/icon-158.png" alt="Gloves of the Archer"> | Gloves of the Archer | 0 | F/T/M/C | 3500 | Arrows and bolts get +1 to hit and +2 damage. New in ASCENT-DTU: [[New-Gear]]. |
 
 ## Bracers
 
 |   | Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|---|
-| <img src="icons/icon-152.png" alt="Bracers of Defense AC8"> | Bracers of Defense AC8 | +2 | F/T/M/C | 500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| <img src="icons/icon-152.png" alt="Bracers of Defense AC6"> | Bracers of Defense AC6 | +4 | F/T/M/C | 1500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| <img src="icons/icon-152.png" alt="Bracers of Defense AC4"> | Bracers of Defense AC4 | +6 | F/T/M/C | 2500 | Worn in the armor place, so not with body armor. They count as magic armor. |
-| <img src="icons/icon-152.png" alt="Bracers of Defense AC2"> | Bracers of Defense AC2 | +8 | F/T/M/C | 4000 | Worn in the armor place, so not with body armor. They count as magic armor. |
+| <img src="icons/icon-152.png" alt="Bracers of Defense AC8"> | Bracers of Defense AC8 | +2 | F/T/M/C | 500 | Worn in the armor place, so not with body armor. A base armor class like body armor: rings and cloaks of protection count with them. |
+| <img src="icons/icon-152.png" alt="Bracers of Defense AC6"> | Bracers of Defense AC6 | +4 | F/T/M/C | 1500 | Worn in the armor place, so not with body armor. A base armor class like body armor: rings and cloaks of protection count with them. |
+| <img src="icons/icon-152.png" alt="Bracers of Defense AC4"> | Bracers of Defense AC4 | +6 | F/T/M/C | 2500 | Worn in the armor place, so not with body armor. A base armor class like body armor: rings and cloaks of protection count with them. |
+| <img src="icons/icon-152.png" alt="Bracers of Defense AC2"> | Bracers of Defense AC2 | +8 | F/T/M/C | 4000 | Worn in the armor place, so not with body armor. A base armor class like body armor: rings and cloaks of protection count with them. |
 
 ## Girdles
 
 |   | Item | AC bonus | F/T/M/C | Value | Effect |
 |---|---|---|---|---|---|
 | <img src="icons/icon-155.png" alt="Girdle of Hill Giant Strength"> | Girdle of Hill Giant Strength | 0 | F/T/-/C | 20000 | Strength 19 while worn. |
+| <img src="icons/icon-155.png" alt="Belt of Dwarvenkind"> | Belt of Dwarvenkind | 0 | F/T/-/C | 7500 | Your Constitution becomes 18, and a human gets infravision (the other races have it). New in ASCENT-DTU: [[New-Gear]]. |
+| <img src="icons/icon-153.png" alt="Sash of the Magi"> | Sash of the Magi | 0 | -/-/M/- | 22000 | For a mage: 1 more spell slot at each spell level that you can cast (after the doubling of a Ring of Wizardry), and saving throws against spells 2 better. New in ASCENT-DTU: [[New-Gear]]. |
 | <img src="icons/icon-153.png" alt="Belt"> | Belt | 0 | F/T/M/C | 1 | A plain belt. No effect. |
 
 ## Weapons with powers

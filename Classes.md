@@ -123,7 +123,7 @@ Strength 18 of a fighter:
 
 ## Saving throws
 
-Roll d20: the save succeeds at the number or more. The level is your higher class level, at most 12. With two classes the better number of the two tables counts. Race, Constitution, Wisdom and magic items do not change saves. Spells use the Spell column.
+Roll d20: the save succeeds at the number or more. The level is your higher class level, at most 12. With two classes the better number of the two tables counts. The best worn Ring, Cloak or Amulet of Protection lowers all five numbers by its bonus. A dwarf or halfling lowers Rod/Staff/Wand and Spell by its Constitution bonus (Con 4-6 1, 7-10 2, 11-13 3, 14-17 4, 18 or more 5). Wisdom changes the save against Confusion, Fear, Hold Person and Scare (Wis 3 -3, 4 -2, 5-7 -1, 15 +1, 16 +2, 17 +3, 18 +4). In 1.3 nothing changes a save. Spells use the Spell column. The statistics screen shows your five numbers.
 
 | Class | Levels | Paralyzation, poison, death | Rod, staff, wand | Petrification, polymorph | Breath | Spell |
 |---|---|---|---|---|---|---|
@@ -225,7 +225,7 @@ Skill points: a new thief has 60 skill points (Player's Handbook). Mirt, at the 
 - Open Locks (key O): one try for each lock and thief level. A lock with strong magic cannot be picked ("Strong magic prevents you from picking this lock.").
 - Find/Remove Traps (key F): search mode, movement at a third of the speed. One find roll for each trap and level; then you choose to remove it. A failed removal on d100 >= 96 sets the trap off.
 - Move Silently (key M) and Hide In Shadows (a roll each time you stop): creatures do not notice you. An attack ends hiding.
-- Climb Walls: the Activate key at a wall, with no weapon in the hand. A failed roll is a slip.
+- Climb Walls: the Climb Wall key (Q, R3 on the gamepad) at a wall, with no weapon in the hand. A failed roll is a slip. Activate takes hold of a ladder but does not climb a wall.
 - Backstab: a melee attack from behind a humanoid creature while Move Silently is on, while no creature that can see you watches you: +4 to hit, damage x2 at levels 1 to 4, x3 at 5 to 8, x4 at 9 to 12, x5 at 13 to 16, x6 at 17 and 18. The Dagger of Impaling adds 3 to 6 on a roll of 19 or 20.
 
 ## Turn undead

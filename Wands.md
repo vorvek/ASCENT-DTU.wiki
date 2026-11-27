@@ -14,6 +14,11 @@ Caster level: for a mage spell the wand uses your level in your first class that
 | <img src="icons/icon-145.png" alt="Wand of Magic Detection"> | Wand of Magic Detection | Detect Magic | 6 | F/T/M/C | 1000 | Cast on you. |
 | <img src="icons/icon-145.png" alt="Wand of Paralyzation"> | Wand of Paralyzation | Hold Person | 6 | -/-/M/- | 2000 |  |
 | <img src="icons/icon-47.png" alt="Rod of Lightning"> | Rod of Lightning | Lightning Bolt | 6 | -/-/M/- | 3000 |  |
+| <img src="icons/icon-145.png" alt="Wand of Sleep"> | Wand of Sleep | Sleep | 6 | -/-/M/- | 3000 | New in ASCENT-DTU: [[New-Gear]]. |
+| <img src="icons/icon-145.png" alt="Wand of Slow"> | Wand of Slow | Slow | 6 | -/-/M/- | 3000 | New in ASCENT-DTU: [[New-Gear]]. |
+| <img src="icons/icon-145.png" alt="Wand of Hold Undead"> | Wand of Hold Undead | Hold Undead | 6 | -/-/M/- | 3000 | New in ASCENT-DTU: [[New-Gear]]. |
+| <img src="icons/icon-46.png" alt="Rod of Minute Meteors"> | Rod of Minute Meteors | Melf's Minute Meteors | 6 | -/-/M/- | 3000 | New in ASCENT-DTU: [[New-Gear]]. |
+| <img src="icons/icon-46.png" alt="Rod of Dispel Magic"> | Rod of Dispel Magic | Dispel Magic | 6 | -/-/M/- | 3000 | New in ASCENT-DTU: [[New-Gear]]. |
 
 The spell rules, also the damage: [[Wizard Spells|Wizard-Spells]].
 

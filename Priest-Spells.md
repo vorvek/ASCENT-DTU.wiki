@@ -29,8 +29,9 @@ First slot at class level 3.
 |---|---|---|---|---|---|---|
 | <img src="icons/icon-81.png" alt="Aid"> | Aid | 5 s | You | 1 minute + 1 per level | None | +1d8 hit points, even above your maximum, and Bless (+1 to hit) for the duration. When it ends, hit points above your maximum are lost. |
 | <img src="icons/icon-78.png" alt="Find Traps"> | Find Traps | 5 s | You | 30 minutes | None | Find/Remove Traps counts as 100 percent, and the search for traps runs all the time. |
-| <img src="icons/icon-102.png" alt="Hold Person"> | Hold Person | 5 s | Everyone within 20 ft of where the missile lands | 2 minutes per level | Negates | Only humanoid creatures and players; not undead, not with Free Action. The target cannot move. Each cast holds at most 1d4 targets; a target that saves does not count. On a player the time is divided by half the Wisdom. |
+| <img src="icons/icon-102.png" alt="Hold Person"> | Hold Person | 5 s | Everyone within 20 ft of where the missile lands | 2 minutes per level | Negates | Only humanoid creatures and players; not undead, not with Free Action. The target cannot move. Each cast holds at most 1d4 targets; a target that saves does not count. Each attack on a held target hits with no attack roll; the hold stays. The original 1.3 game rolls; ASCENT follows AD&D 2nd edition. On you the hold lasts 6 to 18 seconds (with Caster AI a hold that a creature casts lasts 10 seconds at most, and no creature holds you again until 12 seconds after a hold ends, [[Monster-Behavior]]), and you cannot move, turn, look up or down, attack, cast or use an item, except a Potion of Freedom, which ends it. The original 1.3 game holds you for 2 minutes per level divided by half your Wisdom and lets you attack and cast; ASCENT corrects this. |
 | <img src="icons/icon-122.png" alt="Resist Fire"> | Resist Fire | 5 s | You | 1 minute per level | None | Fire damage to you is halved. |
+| <img src="icons/icon-202.png" alt="Spiritual Hammer"> | Spiritual Hammer | 5 s | You | 1 minute per level | None | **New in ASCENT-DTU.** A blue throwing hammer of force is the weapon in your hand while the spell lasts. Your attack throws it: 1d4 + 1 damage at the rate of the Throwing Hammer, and +1 to hit and damage for each 6 levels (at most +3). It never runs out and is a magic weapon, so it hurts the creatures that only magic weapons hurt. The weapon that you held stays in your inventory and is in your hand again when the spell ends. The spell ends when you take another item or a spell into your hand, and at a fumble that would drop the weapon. The hammer is no item: it cannot be dropped, sold or put into a hot key box. AD&D 2nd edition has a hammer that the priest directs at a distance for 3 rounds + 1 per level; ASCENT follows Baldur's Gate. These spell effects end at a rest, at a level change and by Dispel Magic, and a saved game does not keep them. |
 
 ## Level 3
 
@@ -40,7 +41,7 @@ First slot at class level 5.
 |---|---|---|---|---|---|---|
 | <img src="icons/icon-88.png" alt="Continual Light (Cleric)"> | Continual Light (Cleric) | 6 s | Everyone within 1.5 ft of where the missile lands | No end | Negates | A bright light appears where the missile lands and stays. Each creature or player in the area, except you and the blind, is blind with no end unless it saves. Cure Blindness or Deafness ends the blindness. |
 | <img src="icons/icon-121.png" alt="Cure Blindness or Deafness"> | Cure Blindness or Deafness | 60 s | You | Instant | None | Cures your blindness and deafness. It gives no cold resistance, despite its name. Nothing happens if you are neither blind nor deaf. |
-| <img src="icons/icon-92.png" alt="Dispel Magic"> | Dispel Magic | 6 s | Everything within 30 ft of where the missile lands | Instant | None | The target loses all its spell effects, with no save. It also acts on things: a spell missile is destroyed unless it saves (d20 >= 10), a potion on the floor breaks on d20 >= 23 - your level, magic scenery breaks unless it saves, and a spell light goes out unless it saves. |
+| <img src="icons/icon-92.png" alt="Dispel Magic"> | Dispel Magic | 6 s | Everything within 30 ft of where the missile lands | Instant | None | The target loses all its spell effects, with no save. It also acts on things: a spell missile is destroyed unless it saves (d20 >= 10), a potion on the floor breaks on d20 >= 23 - your level, magic scenery breaks unless it saves, and a spell light goes out unless it saves. It is no attack: a creature that is not hostile is not woken and stays at peace, and its friends are not alerted. The original 1.3 game makes it hostile; ASCENT corrects this. |
 | <img src="icons/icon-97.png" alt="Flame Walk"> | Flame Walk | 5 s | You | 1 minute + 1 per level | None | Fire damage to you is halved, as with Resist Fire. |
 | <img src="icons/icon-114.png" alt="Magical Vestment"> | Magical Vestment | 60 s | You | 5 minutes per level | None | Your armor class becomes at most 6 at levels 1 and 2, 5 at levels 3 to 7, 4 at levels 8 to 10, 3 at levels 11 to 13, 2 at levels 14 to 16, 1 at levels 17 and 18, before the Dexterity adjustment. |
 | <img src="icons/icon-117.png" alt="Prayer"> | Prayer | 6 s | You | 1 minute per level | None | Bless (+1 to hit) on you only. |
@@ -57,6 +58,12 @@ First slot at class level 7.
 | <img src="icons/icon-100.png" alt="Free Action"> | Free Action | 7 s | You | 10 minutes per level | None | Ends Hold. Hold Person and the stun of Color Spray do not work on you, and nothing slows your movement. |
 | <img src="icons/icon-98.png" alt="Produce Fire"> | Produce Fire | 7 s | Everything within 12 ft of where the missile lands | Instant | Half | 1d4 + 1 per level fire damage. Scenery in the area can break. |
 
+## New spells of ASCENT-DTU
+
+Spiritual Hammer is new in ASCENT-DTU: the original game, version 1.3, does not have it.
+
+A cleric gets Spiritual Hammer with the other cleric spells of its level, at the level up that gives the first slot of that level; a saved game of a cleric who has that level gets it at the next level start. No scroll of it lies in the dungeon. The drow priestesses of Caster AI cast it too ([[Monster-Behavior]]).
+
 ## Differs from the manual
 
 - Prayer: the manual adds penalties to enemies and bonuses to damage and saves. The game gives only Bless (+1 to hit) to you.
@@ -66,6 +73,6 @@ First slot at class level 7.
 - Magical Vestment: the manual gives the armor class of chain mail (5); the game gives 6 at levels 1 and 2, 5 up to level 7, and better at higher levels.
 - The manual lists Silence, 15' Radius (level 2). There is no such spell.
 - Produce Fire (a new spell of the 1.3 readme) is a level 4 spell that bursts like a small Fireball; the manual gives a fire in the hand.
-- Protection From Fire also has the mage bit: a mage can learn it from a scroll but cannot cast it (the cast check tests the cleric bit first).
+- Protection From Fire also has the mark of a mage. In the original 1.3 game a mage learns it from a scroll but cannot cast it; in ASCENT a mage keeps it as a scroll ([[Scrolls]]).
 
 Where these numbers come from: [[Sources]].

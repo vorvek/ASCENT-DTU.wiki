@@ -94,6 +94,10 @@ Worn in the bow or crossbow place of the paper doll. The bonus is added to the a
 | <img src="icons/icon-27.png" alt="Crossbow +3"> | Crossbow +3 | crossbow | +3 | F/-/-/- | 6000 |  |
 | <img src="icons/icon-20.png" alt="Short Bow of Speed"> | Short Bow of Speed | bow | +2 | F/T/-/- | 4500 | Shoots twice as fast while it is in the bow slot: half the wait between arrows. It is no Haste: you do not move faster, and with Haste the wait is not halved again. The original 1.3 game gives it no power; ASCENT corrects this. |
 
+## New in ASCENT-DTU
+
+With the setting "New gear": the Mace of Disruption is the gift of Daland at the altar of Kelemvor, a Flame Tongue lies in the drow city, the market sells the magic weapons that the original game never gives, and five new wands cast spells ([[Wands]]). See [[New gear and loot|New-Gear]].
+
 ## Differs from the manual
 
 - The manual gives thieves daggers, short swords, long swords, scimitars, clubs, darts, throwing daggers and short bows. The game also gives thieves the Broad Sword.

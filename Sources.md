@@ -25,9 +25,7 @@ After it reads the tables, `DTUGAME.EXE` writes fixed values into fixed lines of
 
 ## The tables of all levels
 
-The item and spell lines of the level tables were compared with `YPINN.BIN`: names, dice, bonuses, values, classes, spell levels, ranges, radii, durations, types and the rule flags. 31 tables are levels of the mission list `DTU.MSN`; all of them agree. The mission levels `madlands`, `playgrnd` have no table of their own in the unpacked files.
-
-The tables `BASE.BIN`, `BAT1.BIN`, `CLAN.BIN`, `CLAN4.BIN`, `DEMO.BIN`, `DROW.BIN`, `MINES1.BIN`, `MOIN1.BIN`, `MULHOR.BIN`, `NETHER.BIN`, `PORTAL.BIN`, `PRISON1.BIN`, `SPIDER.BIN`, `THIEF.BIN`, `TRAIN1.BIN` are not levels of the mission. Of these, `BASE.BIN`, `DEMO.BIN`, `MINES1.BIN`, `MOIN1.BIN`, `PRISON1.BIN`, `SPIDER.BIN`, `TRAIN1.BIN` differ from `YPINN.BIN` (older dialects of the table, docs/formats/tbl.md); the pages do not use them.
+This build did not compare the level tables (no `--tables`).
 
 ## Data tables of the executable
 
@@ -121,7 +119,7 @@ L is the caster level: 0x91EC1 returns the level of the class of the spell. For 
 | Levitate | 29 | 0x8EDB2, 0x9DEAE |  |
 | Light (Mage) | 30 | 0x8DC1D, 0x90CEF | Light 20.0 (player_light of the table fixup). |
 | Light (Cleric) | 31 | 0x8DC1D, 0x90CEF | Light 20.0 (player_light of the table fixup). |
-| Lightning Bolt | 32 | 0x8EE76, 0x91BC3 | The table fixup (0x1AABA) writes elec_damage_dice=6, #1, level 0 and flags 0x802; the case sets #elec_damage_dice = min(L, 10): 1d6 per level, at most 10d6. The missile lives 2 s. |
+| Lightning Bolt | 32 | 0x8EE76, 0x91BC3 | The table fixup (0x1AABA) writes elec_damage_dice=6, #1, level 0 and flags 0x802; the case sets #elec_damage_dice = min(L, 10): 1d6 per level, at most 10d6. The missile lives 2 s in 1.3 and bounces at a wall (0x571C5, 0xA0731); 0x272DD removes it at the first body. Dtu_fix_bolt_pass (dtuobj_missile.c) lets it go on. |
 | Magic Missile | 33 | 0x8EED5, 0x56FF6 | The table fixup (0x1AABA) writes damage_level=1; the dice are rolled at level 1. damage_bonus=1 of the line is not added (0x91BC3 does not read it). |
 | Magical Stone | 34 | 0x8EEFE |  |
 | Magical Vestment | 35 | 0x8EF49, 0xB0606 |  |
@@ -250,16 +248,36 @@ ASCENT corrects these defects of 1.3 that change the rules of these pages. Each 
 | Dtu_fix_one_hit | -origcombat | One hit roll for each swing; 1.3 rolls again in each frame of the hit (about 4 rolls at 60 frames per second). |
 | Dtu_fix_turn_undead | -origcombat | Turn undead keeps its d20 after a T result and does not spoil the next undead when the count is used up. |
 | Dtu_fix_spell_hours | -origcombat | Strength and Infravision do not end at once at a high caster level (10 and 8 in 1.3); their time stops at 4 hours 33 minutes. |
+| Dtu_fix_rest_effects | -origcombat | A rest ends your spell and potion effects. Armor, Stone Skin, Rary's Mnemonic Enhancer and the powers of worn items stay; in 1.3 a rest ends nothing. |
 | Dtu_fix_cure_aid | -origcombat | Cure Light Wounds and Cure Serious Wounds keep the extra hit points of Aid; 1.3 cuts the hit points to the maximum. |
 | Dtu_fix_haste_attack | -origcombat | Haste halves the swing time; 1.3 makes the melee attacks slower. |
 | Dtu_fix_missile_rate | -origcombat | Arrows, bolts and thrown weapons wait their Speed from one shot to the next (Haste halves it, Slow doubles it); in 1.3 each key press fires. |
 | Dtu_fix_speed_items | -origcombat | The Short Bow of Speed in the bow slot shoots and the Short Sword of Quickness in the hand swings twice as fast, as their table lines say; in 1.3 they have no power. It is no Haste: you do not move faster, it does not add to Haste, and with Slow the rate is normal. |
 | Dtu_fix_magic_tint | -origobj | The blue tint of Detect Magic is drawn on all magic things in view; 1.3 draws it mostly on near ones. |
 | Dtu_fix_spell_save_repair | -origchar | Saves of older ASCENT versions get their spells moved back from the item list to the spell lists. |
+| Dtu_fix_learn_class | -origchar | A character learns a spell only when its classes can cast it: a mage keeps Protection From Fire (a priest spell) as a scroll; 1.3 puts it into the mage list, where it cannot be cast. |
+| Dtu_fix_time_wrap | -origcombat | The timers work after 9 hours of play, when the game clock turns negative: spells and potions last their full time, rest places, item pick up, foot steps and traps work. In 1.3 an effect that ends past that point ends at once, and after it no rest place works and no item can be picked up until one is dropped. |
+| Dtu_fix_sleep_wake | -origcombat | Any damage wakes a sleeping character, as in AD&D 2nd edition; in 1.3 only a melee hit does. |
+| Dtu_sleep_view | -origcombat or -nosleepview | While the character sleeps the view is black with "zzz", and the character cannot move, look around or act; in 1.3 nothing shows the sleep. |
 | Dtu_fix_stoneskin_word | -origcombat | Stone Skin keeps your other spell effects. |
 | Dtu_fix_rary_manual | -origcombat | Rary's Mnemonic Enhancer follows the manual. |
 | Dtu_fix_melf_acid | -origcombat | Melf's Acid Arrows makes an attack roll and burns 2d4 a round for 1 round + 1 per 3 levels, as in AD&D 2nd edition; 1.3 does 4 per level in one hit, save for half. |
+| Dtu_fix_bolt_pass | -origcombat | Lightning Bolt goes on through each creature on its line, and comes back from a wall, until its range ends, as in AD&D 2nd edition; in 1.3 the first creature or the player ends it. |
+| Dtu_fix_stoneskin_hit | -origcombat | Stone Skin takes a hit of a creature only after its attack roll hits; in 1.3 a miss uses one up too (D-197). |
+| Dtu_fix_hold_hit | -origcombat | An attack on a held target (Hold Person, Hold Undead, the stun of Mind Blast) hits with no roll, as in AD&D 2nd edition; 1.3 rolls (D-198). |
+| Dtu_fix_player_hold | -origcombat | Hold Person holds you for 6 to 18 seconds and blocks each action but the Potion of Freedom; 1.3 holds for 2 minutes per level divided by half the Wisdom and lets you attack and cast. |
+| Dtu_fix_dispel_peace | -origcombat | Your Dispel Magic is no attack on a creature that is not hostile: it does not wake it, make it hostile or alert its friends, so Daland of the Temple of Myrkul can be freed (D-196). |
+| Dtu_fix_burning_hands | -origcombat | Burning Hands burns each creature within 5 feet in an arc of 120 degrees in front of you, one roll each, as in AD&D 2nd edition; 1.3 fires 6 missiles that fly far and burn where they land. |
+| Dtu_fix_haste_friends | -origcombat | Haste hastes only you and the creatures that are not hostile to you; in 1.3 it hastes every creature around you. |
+| Dtu_fix_hold_undead_hd | -origcombat | Hold Undead holds undead whose levels add up to your level; in 1.3 each undead of your level or less. |
+| Dtu_fix_haste_count | -origcombat | A creature that casts Haste hastes up to its level in creatures; in 1.3 it hastes no one. |
+| Dtu_fix_fireball_blind | -origcombat | A made saving throw stops the blindness of Fireball near the point; in 1.3 the save does not. |
 | Dtu_fix_wizardry_ring | -origcombat | The Ring of Wizardry doubles the slots once. |
+| Dtu_fix_ability_saves | -origcombat | Dwarves and halflings get their Constitution bonus against Rod/Staff/Wand and Spell, and Wisdom changes the save against spells that attack the mind, as in AD&D 2nd edition; in 1.3 they do not. |
+| Dtu_fix_prot_saves | -origcombat | The best Ring, Cloak or Amulet of Protection also makes your saving throws better by its bonus; in 1.3 no item changes a save. The statistics screen shows the five saves. |
+| Dtu_fix_bracers_ac | -origcombat | Rings and cloaks of protection count with the Bracers of Defense; in 1.3 the bracers are magic armor and they do not. |
+| Dtu_fix_armoring_cap | -origcombat | With the Ring of Armoring a better armor never gives a mage a worse armor class under Armor, Magical Vestment or Shield; in 1.3 Bracers of Defense AC6 give AC 6 with Armor and AC8 give AC 5. |
+| Dtu_fix_ring_magic_armor | -origcombat | Only the highest magic protection bonus counts, of the magic of the armor, a Ring, a Cloak and an Amulet of Protection; they count with any armor and shield. In 1.3 no ring counts with magic armor, the cloak only with no shield, magic or heavy armor, and a ring, a cloak and an amulet add. |
 | Dtu_fix_potion_frame | -origcombat | The intelligence potion does not depend on the frame rate. |
 | Dtu_fix_luck_coin | -origcombat | The Potion of Luck uses a coin flip, not the day clock. |
 | Dtu_fix_cursed_scroll | -origcombat | The Cursed Scroll can take up to all but one of your hit points; 1.3 does less than half a point. |
@@ -269,12 +287,24 @@ ASCENT corrects these defects of 1.3 that change the rules of these pages. Each 
 | Dtu_fix_kobold_weapon | -origobj | The kobold spellcaster keeps its weapon on a return visit. |
 | Dtu_fix_drow5_shields | -origobj or -origdrow5 | The dragon hatchling of the drow level has its 100 hit points; 1.3 reads a wrong table entry. |
 | Dtu_fix_scenery_restore | -origobj | Breakable scenery keeps its hit points on a return visit; 1.3 sets it to 1. |
+| Dtu_improved_ai (Improved AI) | -origobj, -noimprovedai or -noimprovements | Creatures notice you only along an open way (a wall or a closed door hides you), an alarm stops at a closed door, only humanoid creatures that fight you open doors, a blow or a missile stops at a wall or a closed door, melee creatures walk up and attack at once, and a creature that would turn hostile after a talk joins the fight of its group ([[Monster-Behavior]]). In 1.3 a melee creature notices you through a closed door. |
+| Dtu_caster_ai (Caster AI) | -origcasterai, -origobj or -noimprovements | Each kind of caster has its own spells, protects itself when it notices you, keeps its distance and casts each round; new spells Mirror Image, Minor Globe of Invulnerability, Spiritual Hammer, Flame Strike and Mind Blast ([[Monster-Behavior]], the spell pages). In 1.3 every caster picks from one table and rarely attacks. |
+| Dtu_new_gear (New gear) | -nonewgear, -origitems or -noimprovements | New content: new magic items, wands and loot, more gold and gems ([[New-Gear]]). |
+| Dtu_class_gear (Gear for single class mages and thieves) | -noclassgear, -origitems, -origscript or -noimprovements | New content: offers of Aleena Paladinstar, Nalbas Oddpepper and Mirt for a character with one class, a mage or a thief ([[New-Gear]]). |
+| Dtu_restored_dragon (The dragon Tamaramagil) | -origobj, -origtamaramagil or -noimprovements | New content: the red dragon of the Temple of the Drow that the files of 1.3 have but no level places ([[Encounters]]). |
+| Dtu_lich_phylactery (The phylactery of the lich) | -origobj, -nophylactery or -noimprovements | New content: an altar of Velsharoon in the east crypts of the Crypts of Clangeddin is the phylactery of the lich Morik Stormhand. Break it and he fights without Stone Skin, Shield, Minor Globe of Invulnerability and Mirror Image; break it during the fight and they end at once. |
 | Dtu_fix_bane_texture | -origobj | Two spinning objects in Bane's level get their own texture; 1.3 takes it from the level played before. |
 | Dtu_fix_revive | -origobj or -origrevive | A killed troll (a regenerating creature) gets up again unless fire or acid hurt it. Fire or acid on the fallen body, or weapon damage equal to its full hit points while it is down, destroys it. It gives its experience one time, when it stays dead; in 1.3 it never gets up. |
 | Dtu_fix_body_ray | -origcombat | An arrow, bolt or thrown weapon shot steeply down at a low or wide creature from close range hits it; in 1.3 it misses. |
 | Dtu_fix_prison_items | -origprison | In the prison of the Shadow Thieves every item that you do not wear goes to the thieves; 1.3 loses every second item and copies the next one. |
 | Dtu_fix_market_charisma | none | The market uses the Charisma of your character; 1.3 uses the Charisma of the character made last in the same run of the program. |
 | Dtu_fix_market_sell_count | none | A sale adds the number sold to the stock of the market; 1.3 adds the number that you had. |
+| Dtu_fix_market_charges | -origfe | A wand from the market that has no count gets the charges of its kind; 1.3 gives it charges with no limit. |
+| Dtu_fix_market_buy_stock | -origfe | Items that your bag cannot take stay in the market; 1.3 removes them from the stock. |
+| Dtu_fix_market_reward | -origfe | Each reward of Khelben adds its goods to the market, also before your first visit there, and a saved game gets the goods of the rewards it missed; 1.3 loses the goods of a reward before the first visit, and the port had no reward goods before 2026-11-27 (D-149). |
+| Dtu_fix_market_spell_line | -origfe | A bought scroll that goes into a spell book gets no sale line; in 1.3 that line sells for no gold (D-194). |
+| (port correction) | none | The market buys the scrolls of the item list, as 1.3 does (0x8770C); the port did not offer them before 2026-11-27. |
+| (port correction) | none | Typed names (the character, a saved game) follow the keyboard layout of the system: dead keys, AltGr and the letters of the fonts work; the keys of the controls stay where they are. |
 | Dtu_fix_item_names | -origitems | Items with a wrong name show the right one: the Cloak of Lathander (1.3: Lathandar), the Ring of Armoring and three more. |
 | Dtu_rulebook_items (off by default) | -rulebookitems turns it on; -norulebookitems, -origitems and -noimprovements turn it off | The setting Rulebook items: some item values and class limits of the AD&D 2nd edition rulebooks. |
 | Dtu_max_hp_level_up (off by default) | -maxhplevelup turns it on; -nomaxhplevelup turns it off | The setting Maximum HP on level up: a level that rolls its hit die gets the full die (the constitution bonus and the half for two classes stay). |
@@ -386,6 +416,42 @@ Lines for spells, traps and creatures, and lines that the tables mark as unused.
 | 87 | Spectator Burn | Spectator Burn (creature) |
 | 88 | Spectator Burn | Spectator Burn (creature) |
 | 79 | Ice Shards | creature weapon; casts spell line 51 (Find Traps) |
+
+## New gear (ASCENT-DTU)
+
+The page [[New-Gear]] is the setting "New gear" of ASCENT (`Dtu_new_gear`, `engine/main/dtugear.c` and `dtugear.h`; docs/re/objects.md, "New gear"). The tool reads the tables of the code with `tools/gear_tables.py`:
+
+- The new item lines: `Gear_lines` (read after the table fixup by the table reader, armor 53 and up, misc 128 and up), their armor class `Gear_armor_ac`; the effects by number in `dtuchar.c` (`item_bits`: boot bit 5, cloak and armor bit 1, belt bit 6, ring bit 15; `archer_bonus`, `regen_frame`, the constitution of the belt) and the Mirror Shield in `dtu_gear_mirror` (called from `missile_hit_object`, `dtuobj_missile.c`).
+- The wands: `Gear_wands` (the lines 63 to 67 of 1.3 have `enemy_spell=-1` and no `PC_spell`); the values of the Mace of Disruption and the Flame Tongue: `Gear_values`.
+- The market: `Gear_market` (stage, quantity, class, number, count), `Gear_market_removed`; the stages are the rewards 0x879A7 of the missions (docs/re/scripts.md, section 8).
+- The Mace of Disruption: script 160 gives misc 75 (`dtu_gear_script_give`, from the GIVE statement 0xA8F77 of `dtuscript.c`). Daland is held by the level fix 0xAD129 and cannot talk while held (0xABBE5).
+- The Flame Tongue: `dtu_gear_place_flame_tongue` (`dtuobj_setup.c`), level 21 of DTU.MSN at -172.5 -60.0 435.0, once in a game (global flag 0xF0).
+- The drops: `gear_drops` (`dtuobj_combat.c`) with `dtu_gear_gold`, `dtu_gear_gem` and `dtu_gear_gem_class` (the door bit, a person model of Improved AI, a spell level, a spell as the weapon, the weapons 81 to 88); the rule of 1.3 is 0x6A639. The named people: `Gear_no_gold`.
+- The treasury of the dragon: `Gear_dragon` (`dtu_gear_dragon_treasure`).
+- The checks: `tools/check_items.py` (gear_*), `tools/questtest.py` (myrkul_daland_*), `tools/check_saveload.py` (the fourth and fifth run), `tools/gear_income.py` (the gold and gems of the levels).
+
+## Spells of the port (ASCENT-DTU)
+
+The spell lines 56 and up are added by the port after the table fixup of each table (`dtu_spell_port_line`, `engine/main/dtuspell.c`); their cast times are `port_cast_time`. The tool reads both with `tools/port_tables.py`. The icons 200 and up are new art of `tools/spell_icons.py`, stored as color numbers in `engine/main/dtuspellicons.h` and read from there. The scrolls of Caster AI are the table `Port_scrolls` of `dtuobj_setup.c`; the prices of Aleena Paladinstar are in `patch_aleena` of `dtuscript.c`. docs/re/spells.md, section 15.
+
+| Spell | Line | Cast | Code |
+|---|---|---|---|
+| Mirror Image | 56 | 2 s | dtuspell.c: spell_amount (1d4 + L/3, at most 8), dtu_spell_mirror_takes; dtuobj_combat.c dtu_hit_test_vs |
+| Minor Globe of Invulnerability | 57 | 4 s | dtuspell.c: dtu_spell_globe, globe_stops (in apply_spell, so each path of a spell) |
+| Spiritual Hammer | 58 | 5 s | dtuspell.c: hammer_bonus (L/6, at most 3), dtu_spell_port_weapon_line; dtucombat.c hand_weapon |
+| Flame Strike | 59 | 8 s | creature spell ([[Monster-Behavior]]) |
+| Mind Blast | 60 | 1 s | creature spell ([[Monster-Behavior]]) |
+
+Corrected rules of 1.3 spells on the spell pages: Lightning Bolt (D-195, `Dtu_fix_bolt_pass`), Dispel Magic (D-196, `Dtu_fix_dispel_peace`), Stone Skin (D-197, `Dtu_fix_stoneskin_hit`), Hold Person and held targets (D-198, `Dtu_fix_hold_hit`; `Dtu_fix_player_hold`, `engine/main/dtuhold.h`), Sleep (D-191, `Dtu_fix_sleep_wake`; `Dtu_sleep_view`), the spell books of scrolls (D-189, `Dtu_fix_learn_class`). The D numbers are the rows of docs/audit/defects-1.3.md.
+
+## Monster behavior and encounters (ASCENT-DTU)
+
+- [[Monster-Behavior]], Improved AI: `Dtu_improved_ai`, `engine/main/dtuobj_aware.c` (`creature_senses_player`, `creature_in_combat`, `creature_join_fight`, `attack_wall_between`; the distances `DTU_HEAR_DIST`, `DTU_ALARM_DIST`, `DTU_JOIN_DIST` and the time `DTU_COMBAT_TIME`, read by the tool) and `dtuobj_ai.c` (`opens_doors`, `melee_fighter`); docs/re/ai.md, "Improved AI".
+- [[Monster-Behavior]], Caster AI: `Dtu_caster_ai`; the lists `Caster_lists`, the types `Caster_types` and `Caster_limits` of `engine/main/dtucaster.h` (the table of the page is made from them); the numbers `CAI_` and `CASTER_HOLD_` of `dtuspell.c` and `DTU_CASTER_KEEP_` of `dtuspell.h`; docs/re/ai.md, "Caster AI".
+- [[Encounters]], the dragon: `Dtu_restored_dragon` and `Dtu_fix_tamaramagil`, `engine/main/dtudragon.c` (the `DR_` numbers and the table `Dr_treasure`, read by the tool); the hoard of 1.3 is objects 50 to 60 of DROW2; docs/re/dragon.md.
+- [[Encounters]], the lich: `Dtu_lich_phylactery`, `engine/main/dtulich.c`; his list and `Caster_limits` (`lich3`) of `dtucaster.h`; the test fights of `tools/caster_balance.py lich` (docs/re/ai.md, "The lich and the holds, measured"); docs/re/lich.md.
+- [[Encounters]], the Rod of Kelemvor: `dtu_gear_rod_*` of `engine/main/dtugear.c`, `dtu_gear_place_rod` of `dtuobj_setup.c`; docs/re/objects.md, "The Rod of Kelemvor".
+- The class gear on [[New-Gear]]: the table of the tool is checked against the sales, the prices and the missions of the blocks of `engine/main/dtuclassgear.c` and the lines `Class_lines`, `Class_arrow`, `Class_market` of `dtugear.c` (`tools/gear_tables.py`); docs/re/scripts.md, section 10.
 
 ## Item line values the game does not use
 

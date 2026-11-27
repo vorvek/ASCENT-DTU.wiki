@@ -10,4 +10,7 @@
 - [[Scrolls]]
 - [[Wizard Spells|Wizard-Spells]]
 - [[Priest Spells|Priest-Spells]]
+- [[New gear and loot|New-Gear]]
+- [[Encounters]]
+- [[Monster behavior|Monster-Behavior]]
 - [[Sources]]
