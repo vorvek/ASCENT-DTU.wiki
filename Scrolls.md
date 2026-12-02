@@ -13,7 +13,7 @@ Only a mage or a cleric can put a spell item in a hot key box, and its class mus
 |   | Scroll | Effect |
 |---|---|---|
 | <img src="icons/icon-140.png" alt="Scroll"> | Scroll | USE: read its contents. |
-| <img src="icons/icon-141.png" alt="Cursed Scroll"> | Cursed Scroll | USE: the screen shakes, then each of these with a 50% chance: Confusion, Continual Light, Scare, Hold Person and Fireball on you, the map forgotten, and each ability score set to a random value from 1 to its value. Then damage from 0 to your hit points - 1. Not used up. Quest item. The original 1.3 game does less than half a point of damage; ASCENT corrects this. |
+| <img src="icons/icon-141.png" alt="Magic Scroll"> | Magic Scroll | USE: read it. Quest item. <details><summary>What it really does (spoiler)</summary>It is the Cursed Scroll. The screen shakes, then each of these with a 50% chance: Confusion, Continual Light, Scare, Hold Person and Fireball on you, the map forgotten, and each ability score set for good to a random value from 1 to its value. Then damage from 0 to your hit points - 1. Not used up. The original 1.3 game does less than half a point of damage; ASCENT corrects this. The original also calls it Cursed Scroll from the start; with the setting "Hidden curses" (on by default) it is a Magic Scroll with no word of the curse until you read one, and the message log then tells what the curse did.</details> |
 | <img src="icons/icon-142.png" alt="Scroll of the Illithids"> | Scroll of the Illithids | Quest item. Using it does nothing. |
 | <img src="icons/icon-141.png" alt="Thief Scroll"> | Thief Scroll | USE: shows a clue. Quest item. The original 1.3 game calls it "thief scroll"; ASCENT corrects the name. |
 

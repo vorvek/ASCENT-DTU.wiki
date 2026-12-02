@@ -37,13 +37,13 @@ Five wands of the game files that had no spell now cast one. They work as the ot
 | <img src="icons/icon-46.png" alt="Rod of Minute Meteors"> | Rod of Minute Meteors | Melf's Minute Meteors | 6 | -/-/M/- | 3000 | the market of Waterdeep when Khelben sends you after the Spider Piece of the drow (after the first drow mission) |
 | <img src="icons/icon-46.png" alt="Rod of Dispel Magic"> | Rod of Dispel Magic | Dispel Magic | 6 | -/-/M/- | 3000 | the market of Waterdeep when Khelben sends you to the beholder caves (after the illithids) |
 
-## The Rod of Kelemvor
+## The Rod of Spellbreaking
 
-A rod that every class can use. Each use casts Dispel Magic at caster level 12. It has one charge: a rest at a rest place charges it again, and it is never used up. Value 50; the market does not sell it. It lies at the feet of Daland in the hidden crypts of the Temple of Myrkul: use it on him to free him. Its Dispel Magic also ends the protections of a spellcaster. Not the same item as the Rod of Dispel Magic above (a mage only, its charges are used up).
+A rod that every class can use. Each use casts Dispel Magic at caster level 12. It has one charge: a rest at a rest place charges it again, and it is never used up. Value 50; the market does not sell it. It lies in a locked cell of the Orc Prison (mission 10, on the way to the mine), behind a Guardian Skeleton ([[Encounters]]). Its Dispel Magic ends the protections of a spellcaster. Not the same item as the Rod of Dispel Magic above (a mage only, its charges are used up).
 
 ## Items of the original game
 
-- Mace of Disruption: Daland of the Temple of Myrkul gives it with the Potion of Extra-Healing when the altar of Kelemvor is consecrated. Value 4500 with the setting. How: Daland stands in hidden crypts, held by a curse that also keeps him from talking. Cast Dispel Magic on him (the spell, a scroll, or a wand or rod of it; the Rod of Kelemvor at his feet works for every class): he stays your friend and can talk. The tombs of Mulhorand have a scroll of the spell for a mage. Hear his tale and take his flask of Dragon's Blood, pour it on the altar of Kelemvor in the living quarters of the temple, then talk to him again.
+- Mace of Disruption: Daland of the Temple of Myrkul gives it with the Potion of Extra-Healing when the altar of Kelemvor is consecrated. Value 4500 with the setting. How: Daland stands in hidden crypts, transfixed by a curse. Hear his tale and take his flask of Dragon's Blood, pour it on the altar of Kelemvor in the living quarters of the temple, then talk to him again ([[Encounters]]).
 - Flame Tongue: one lies in the Temple of the Drow (the second drow level), in a prison cell of the troll wing, at the far end of the corridors from their entry. Its fire stops the regeneration of a troll. Value 6000 with the setting. The market sells another one when Khelben sends you to the beholder caves (after the illithids).
 - The market of the original game sells the Flame Tongue when Khelben sends you to the drow city (after the temple of Clangeddin). With the setting it does not: the market sells it later (above). A market that already has it keeps it.
 
@@ -67,22 +67,24 @@ The original game has rules for these magic items but never gives them to you. T
 | <img src="icons/icon-92.png" alt="Scroll of Dispel Magic"> | Scroll of Dispel Magic | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | 3 | 600 |
 | <img src="icons/icon-29.png" alt="Bolt +1"> | Bolt +1 | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | many | 300 |
 | <img src="icons/icon-138.png" alt="Ring of Free Action"> | Ring of Free Action | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 2500 |
-| <img src="icons/icon-148.png" alt="Amulet of Protection +3"> | Amulet of Protection +3 | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 4500 |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +3"> | Amulet of Protection +3 | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 8000 |
 | <img src="icons/icon-151.png" alt="Chameleon Cloak"> | Chameleon Cloak | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 4500 |
 | <img src="icons/icon-138.png" alt="Ring of Protection +3"> | Ring of Protection +3 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 1 | 4500 |
 | <img src="icons/icon-27.png" alt="Crossbow +3"> | Crossbow +3 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 1 | 6000 |
 | <img src="icons/icon-92.png" alt="Scroll of Dispel Magic"> | Scroll of Dispel Magic | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 3 | 600 |
 | <img src="icons/icon-29.png" alt="Bolt +2"> | Bolt +2 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | many | 300 |
-| <img src="icons/icon-148.png" alt="Amulet of Protection +4"> | Amulet of Protection +4 | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
+| <img src="icons/icon-148.png" alt="Amulet of Protection +4"> | Amulet of Protection +4 | when Khelben sends you to the beholder caves (after the illithids) | 1 | 20000 |
 | <img src="icons/icon-151.png" alt="Cloak of Elvenkind"> | Cloak of Elvenkind | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
 | <img src="icons/icon-151.png" alt="Elven Cloak"> | Elven Cloak | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
 | <img src="icons/icon-157.png" alt="Boots of Levitation"> | Boots of Levitation | when Khelben sends you to Ibbalar (after the Crystal Rose and the Madlands) | 1 | 15000 |
 
 A scroll is read by a character of its class: the Scroll of Dispel Magic by a mage. It frees Daland and ends the protections of a spellcaster.
 
+The setting also changes the values of the Amulets of Protection (the original game asks 1500 for each plus) and of the Cloaks of Protection (the original game asks 10000 for each plus): Amulet of Protection +1 1500, Amulet of Protection +2 3500, Amulet of Protection +3 8000, Amulet of Protection +4 20000, Amulet of Protection +5 45000, Cloak of Protection +1 1500, Cloak of Protection +2 3500, Cloak of Protection +3 8000. The market price follows the value and your Charisma.
+
 ## The market of Waterdeep
 
-Each reward of Khelben adds goods to the market. The setting adds these to the goods of the original game. "Many": the market has no limit of that good from then on.
+Each reward of Khelben adds goods to the market. The setting adds these to the goods of the original game. "Many": the market has no limit of that good from then on (the list of the market shows "*" for it). The list shows a shorter name for an item whose name does not fit it: Sword of Quickness for the Short Sword of Quickness, Hill Giant Girdle for the Girdle of Hill Giant Strength, Hill Giant Potion for the Potion of Hill Giant Strength, Poshun uv Gient Inteljuns for the Poshun uv Hil Gient Inteljuns, Fireproof Plate Mail for the Plate Mail of Fire Resistance, Bow of Lightning +3 for the Short Bow of Lightning +3. The description window shows the whole name.
 
 | When | New goods |
 |---|---|
@@ -165,9 +167,9 @@ The setting "Caster AI" (Improvements menu, on by default) brings three new spel
 
 The hoard of the dragon has more than these 6 items, and the encounter has its own page: [[Encounters]].
 
-## Gear for single class mages and thieves
+## Single class mage and thief gear
 
-The setting "Gear for single class mages and thieves" (Improvements menu, on by default) gives a character with one class, a mage or a thief, offers that the other characters do not get. No new class power: only gear, and it costs gold. A character with two classes, a fighter or a cleric sees none of them. Each item is sold once; the arrows and the scrolls can be bought again, the potions three times. The new items need the setting "New gear" too. The gold is the price; the market buys these items back for less.
+The setting "Single class mage and thief gear" (Improvements menu, on by default) gives a character with one class, a mage or a thief, offers that the other characters do not get. No new class power: only gear, and it costs gold. A character with two classes, a fighter or a cleric sees none of them. Each item is sold once; the arrows and the scrolls can be bought again, the potions three times. The new items need the setting "New gear" too. The gold is the price; the market buys these items back for less.
 
 - A mage: talk to Aleena Paladinstar in the Yawning Portal and ask for her scrolls. Her first menu has the new reply lines.
 - A thief: Nalbas Oddpepper makes his offer at the first talk, and has his little stock at each later talk. Mirt the Merchant opens his old guild things at a talk after the first.

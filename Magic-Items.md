@@ -138,7 +138,7 @@ Potions, wands and scrolls have their own pages: [[Potions]], [[Wands]], [[Scrol
 
 ## Notes
 
-- Quest items cannot be dropped ("You can't drop that."): the keys, the Spider Pieces, the Spider Amulet, the Cursed Scroll and the other items of the quests.
+- Quest items cannot be dropped ("You can't drop that."): the keys, the Spider Pieces, the Spider Amulet, the scroll of Xabash and the other items of the quests.
 - A stack that does not fit in your inventory: you take what fits, and the rest stays on the floor. The original 1.3 game loses the rest; ASCENT corrects this.
 - The 1.3 readme lists new items: Potion of Invisibility, Ring of Wizardry, Cloak of Lathandar, Drowslayer and +3 Longsword. ASCENT spells the name of the god Lathander.
 - ASCENT corrects these item names (the option -origitems gives the names of 1.3): "Cloak of Lathandar" is Cloak of Lathander; "Armoring" is Ring of Armoring; "Black Key" is Black Gem Key; "Club+1" is Club +1; "thief scroll" is Thief Scroll.

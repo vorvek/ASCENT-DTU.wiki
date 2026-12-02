@@ -1,8 +1,8 @@
 # Encounters (ASCENT-DTU)
 
-> **Spoiler warning.** This page tells how two fights of the middle of the game go. Each section starts with a short summary; the details are hidden under a second warning.
+> **Spoiler warning.** This page tells how two fights of the middle of the game go, how the quest of Daland goes, and where the Rod of Spellbreaking lies. Each section starts with a short summary; the details are hidden under a second warning.
 
-Both encounters are new in ASCENT-DTU. Each is a setting of the group "Restored and new content" of the Improvements menu, on by default, and takes effect at the next load of its level.
+The two encounters are new in ASCENT-DTU. Each is a setting of the group "Restored and new content" of the Improvements menu, on by default, and takes effect at the next load of its level.
 
 ## The dragon Tamaramagil
 
@@ -63,7 +63,7 @@ In short: with Caster AI he protects himself with Stone Skin, Shield, Minor Glob
 
 ### How to break his protections
 
-- **Dispel Magic** on him ends all his protections, with no save: the spell, a scroll, a Rod of Dispel Magic, or the Rod of Kelemvor (below). A scroll of it lies in a crypt cell of the west wing of the upper level.
+- **Dispel Magic** on him ends all his protections, with no save: the spell, a scroll, a Rod of Dispel Magic, or the Rod of Spellbreaking (below). A scroll of it lies in a crypt cell of the west wing of the upper level.
 - **The altar of Velsharoon.** Morik was a priest of Velsharoon, and his phylactery is an altar of his god in an empty crypt cell of the east wing of the upper level. A thief picks the lock of the wing; the others open it when they bring the Dwarven Sword of the level to the shield at its door. One blow of a weapon breaks the altar, and so do Fireball, Lightning Bolt and Dispel Magic. Broken before the fight, he fights without his protections; broken during the fight, they end at once. Another scroll of Dispel Magic lies in that cell.
 - **How much it matters.** In the test fights of the port (a character who walks up and fights, with a few healing potions) a fighter of level 6 won 3 of 10 fights without help and 10 of 10 with Dispel Magic or the broken altar; a cleric of level 6 won 3, 5 and 9 of 10; a thief/mage of level 5/5 won none without help and 9 or 10 of 10 with it.
 - The hints: Barander, a priest of Lathander in the Temple of Clangeddin, speaks of the phylactery when you ask how the lich can be stopped, and at your arrival in the crypts you see tracks of bare bone that lead again and again to the east crypts.
@@ -71,16 +71,28 @@ In short: with Caster AI he protects himself with Stone Skin, Shield, Minor Glob
 
 </details>
 
-## The Rod of Kelemvor and Daland
+## Daland
 
-Setting: "New gear" for the rod. In the Temple of Myrkul, Daland stands in hidden crypts, held by a curse that also keeps him from talking.
+In the Temple of Myrkul, Daland, a priest of Kelemvor, stands in hidden crypts, transfixed by a curse. In the original game the curse also kept him from talking, so his quest needed a Dispel Magic first, and his first words after it were the ones for a player who had refused him. ASCENT lets him talk while he is transfixed, and his first words are his greeting (the option -origscript gives the old rules).
 
-<details><summary>Show how to free him (spoilers)</summary>
+<details><summary>Show his quest (spoilers)</summary>
 
-- The Rod of Kelemvor lies at his feet. Every class can use it: each use casts Dispel Magic at caster level 12. It has one charge, and a rest at a rest place charges it again; it is never used up. The market does not sell it.
-- Use it on him (or any Dispel Magic: the spell, a scroll, a wand or rod of it). He stays your friend, because your Dispel Magic is no attack, and he can talk. With the rod in your pack, the talk to the held Daland hints at it.
-- Hear his tale and take his flask of Dragon's Blood, pour it on the altar of Kelemvor in the living quarters of the temple, then talk to him again. He gives the Mace of Disruption and a Potion of Extra-Healing.
+- Hear his tale and take his flask of Dragon's Blood, pour it on the altar of Kelemvor in the living quarters of the temple, then talk to him again. His god frees him, and he gives a Potion of Extra-Healing (and the Mace of Disruption with the setting "New gear").
+- Refuse his tale, and the next time he says that you had no time for him, and he has none for you.
+- Dispel Magic still ends the curse; he stays your friend, because your Dispel Magic is no attack.
+
+</details>
+
+## The Rod of Spellbreaking
+
+Setting: "New gear". A rod of the jailers of the Orc Prison (mission 10, on the way to the mine), made to break the spells of a captive.
+
+<details><summary>Show where it is (spoilers)</summary>
+
+- It lies at the back of the cell of the skeleton, on the lower floor of the cell block of the men. The orc guard of the guard room carries the key of the cells; a thief can pick the lock. The skeleton is a Guardian Skeleton of 72 hit points, and the open door sets it free.
+- Every class can use it: each use casts Dispel Magic at caster level 12. It has one charge, and a rest at a rest place charges it again; it is never used up. The market does not sell it.
 - Later, the rest place of the Third Tier Hub or the one of the Crypts of Clangeddin charges the rod again before the lich, and its Dispel Magic ends his protections.
+- In a game that started with an older build of ASCENT, the rod may lie at the feet of Daland instead. Each game has one.
 
 </details>
 
