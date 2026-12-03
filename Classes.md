@@ -223,7 +223,7 @@ Skill points: a new thief has 60 skill points (Player's Handbook). Mirt, at the 
 | A magic trap (one that makes a creature or a thing) | Find/Remove Traps counts half |
 
 - Open Locks (key O): one try for each lock and thief level. A lock with strong magic cannot be picked ("Strong magic prevents you from picking this lock.").
-- Find/Remove Traps (key F): search mode, movement at a third of the speed. One find roll for each trap and level; then you choose to remove it. A failed removal on d100 >= 96 sets the trap off.
+- Find/Remove Traps (key F): search mode, movement at a third of the speed. One find roll for each trap and level; then you choose to remove it. A failed removal on d100 >= 96 sets the trap off. Only a trap in reach (40 units) in front of you is searched, and the weapon in the hand plays no part. The search tells its result, also when it finds nothing. With "Traps in scenery" it also finds the fire trap of the crate in the Yawning Portal; once disabled, the crate breaks with no fire.
 - Move Silently (key M) and Hide In Shadows (a roll each time you stop): creatures do not notice you. An attack ends hiding.
 - Climb Walls: the Climb Wall key (Q, R3 on the gamepad) at a wall, with no weapon in the hand. A failed roll is a slip. Activate takes hold of a ladder but does not climb a wall.
 - Backstab: a melee attack from behind a humanoid creature while Move Silently is on, while no creature that can see you watches you: +4 to hit, damage x2 at levels 1 to 4, x3 at 5 to 8, x4 at 9 to 12, x5 at 13 to 16, x6 at 17 and 18. The Dagger of Impaling adds 3 to 6 on a roll of 19 or 20.

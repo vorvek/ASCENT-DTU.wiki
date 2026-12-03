@@ -58,29 +58,29 @@ The original game has rules for these magic items but never gives them to you. T
 | <img src="icons/icon-133.png" alt="Potion of Invisibility"> | Potion of Invisibility | when Khelben sends you to the tombs of Mulhorand (after the Shadow Thieves) | 2 | 500 |
 | <img src="icons/icon-132.png" alt="Poshun uv Hil Gient Inteljuns"> | Poshun uv Hil Gient Inteljuns | when Khelben sends you to the tombs of Mulhorand (after the Shadow Thieves) | 1 | 50 |
 | <img src="icons/icon-35.png" alt="Dart +2"> | Dart +2 | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) | 10 | 200 |
-| <img src="icons/icon-29.png" alt="Bolt +2"> | Bolt +2 | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) | 6 | 300 |
+| <img src="icons/icon-29.png" alt="Bolt +2"> | Bolt +2 | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) | 6 | 75 |
 | <img src="icons/icon-160.png" alt="Glim-Gauntlet"> | Glim-Gauntlet | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) | 1 | 1500 |
 | <img src="icons/icon-145.png" alt="Wand of Magic Detection"> | Wand of Magic Detection | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) | 1 | 1000 |
 | <img src="icons/icon-133.png" alt="Potion of Anti-Magic"> | Potion of Anti-Magic | when Khelben sends you to the mine (after the Scarab Beetle of the tombs) | 1 | 2400 |
 | <img src="icons/icon-138.png" alt="Ring of Quickness"> | Ring of Quickness | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | 1 | 3000 |
 | <img src="icons/icon-145.png" alt="Wand of Confusion"> | Wand of Confusion | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | 1 | 3000 |
 | <img src="icons/icon-92.png" alt="Scroll of Dispel Magic"> | Scroll of Dispel Magic | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | 3 | 600 |
-| <img src="icons/icon-29.png" alt="Bolt +1"> | Bolt +1 | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | many | 300 |
+| <img src="icons/icon-29.png" alt="Bolt +1"> | Bolt +1 | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | many | 30 |
 | <img src="icons/icon-138.png" alt="Ring of Free Action"> | Ring of Free Action | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 2500 |
 | <img src="icons/icon-148.png" alt="Amulet of Protection +3"> | Amulet of Protection +3 | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 8000 |
 | <img src="icons/icon-151.png" alt="Chameleon Cloak"> | Chameleon Cloak | when Khelben sends you to the drow city (after the temple of Clangeddin) | 1 | 4500 |
 | <img src="icons/icon-138.png" alt="Ring of Protection +3"> | Ring of Protection +3 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 1 | 4500 |
 | <img src="icons/icon-27.png" alt="Crossbow +3"> | Crossbow +3 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 1 | 6000 |
 | <img src="icons/icon-92.png" alt="Scroll of Dispel Magic"> | Scroll of Dispel Magic | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | 3 | 600 |
-| <img src="icons/icon-29.png" alt="Bolt +2"> | Bolt +2 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | many | 300 |
+| <img src="icons/icon-29.png" alt="Bolt +2"> | Bolt +2 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | many | 75 |
 | <img src="icons/icon-148.png" alt="Amulet of Protection +4"> | Amulet of Protection +4 | when Khelben sends you to the beholder caves (after the illithids) | 1 | 20000 |
 | <img src="icons/icon-151.png" alt="Cloak of Elvenkind"> | Cloak of Elvenkind | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
-| <img src="icons/icon-151.png" alt="Elven Cloak"> | Elven Cloak | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
+| <img src="icons/icon-151.png" alt="Cloak of Invisibility"> | Cloak of Invisibility | when Khelben sends you to the beholder caves (after the illithids) | 1 | 6000 |
 | <img src="icons/icon-157.png" alt="Boots of Levitation"> | Boots of Levitation | when Khelben sends you to Ibbalar (after the Crystal Rose and the Madlands) | 1 | 15000 |
 
 A scroll is read by a character of its class: the Scroll of Dispel Magic by a mage. It frees Daland and ends the protections of a spellcaster.
 
-The setting also changes the values of the Amulets of Protection (the original game asks 1500 for each plus) and of the Cloaks of Protection (the original game asks 10000 for each plus): Amulet of Protection +1 1500, Amulet of Protection +2 3500, Amulet of Protection +3 8000, Amulet of Protection +4 20000, Amulet of Protection +5 45000, Cloak of Protection +1 1500, Cloak of Protection +2 3500, Cloak of Protection +3 8000. The market price follows the value and your Charisma.
+The setting also changes the values of the Amulets of Protection (the original game asks 1500 for each plus) and of the Cloaks of Protection (the original game asks 10000 for each plus): Amulet of Protection +1 1500, Amulet of Protection +2 3500, Amulet of Protection +3 8000, Amulet of Protection +4 20000, Amulet of Protection +5 45000, Cloak of Protection +1 1500, Cloak of Protection +2 3500, Cloak of Protection +3 8000. The bolts cost a little more than the arrow of the same plus (the original game asks 1 for a Bolt and 300 for a Bolt +1 or +2): Arrows +1 25, Arrows +2 60, Bolt 2, Bolt +1 30, Bolt +2 75. The market price follows the value and your Charisma.
 
 ## The market of Waterdeep
 
@@ -94,7 +94,7 @@ Each reward of Khelben adds goods to the market. The setting adds these to the g
 | when Khelben sends you to the temple of Myrkul (after the Spider Piece of the mine) | Boots of Free Action, Cloak of Fire Resistance, Wand of Hold Undead, Ring of Quickness, Wand of Confusion, Scroll of Dispel Magic, Arrows +2, Arrows +1 (now many: no limit), Bolt +1 (now many: no limit), Wand of Lightning Bolts (with the class gear, below) |
 | when Khelben sends you to the drow city (after the temple of Clangeddin) | Ring of Free Action, Amulet of Protection +3, Chameleon Cloak, Fire Arrows (now many: no limit), Acid Arrows |
 | when Khelben sends you after the Spider Piece of the drow (after the first drow mission) | Mirror Shield, Rod of Minute Meteors, Ring of Protection +3, Crossbow +3, Scroll of Dispel Magic, Arrows +3, Arrows +2 (now many: no limit), Bolt +2 (now many: no limit) |
-| when Khelben sends you to the beholder caves (after the illithids) | Rod of Dispel Magic, Flame Tongue, Amulet of Protection +4, Cloak of Elvenkind, Elven Cloak, Assassin's Dagger +3, Acid Arrows (now many: no limit), Dispelling Arrows |
+| when Khelben sends you to the beholder caves (after the illithids) | Rod of Dispel Magic, Flame Tongue, Amulet of Protection +4, Cloak of Elvenkind, Cloak of Invisibility, Assassin's Dagger +3, Acid Arrows (now many: no limit), Dispelling Arrows |
 | when Khelben sends you to Ibbalar (after the Crystal Rose and the Madlands) | Ring of Regeneration, Boots of Levitation, Arrows +3 (now many: no limit), Dispelling Arrows |
 
 ## Bows and arrows

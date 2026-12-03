@@ -27,26 +27,27 @@ In the original game every spellcaster picks from one list that favors light spe
 - **One cast each round.** A choice each 6 seconds, then the cast time of the spell (at most 6 seconds). A hit that hurts the caster while it casts ruins the spell; it tries again 3 seconds later. A caster needs a free line to you: behind a closed door it casts nothing and gets no protections.
 - **A sensible choice.** It does not cast a spell that cannot reach you, a missile that a wall or a creature would stop, Burning Hands out of reach, a Fireball with itself or an ally in the blast, Magic Missile against Shield, Hold Person against Free Action, Protection From Evil or a hold, the same Hold Person within 30 seconds of its last one, Slow or Fear on you twice, or a spell that your Minor Globe of Invulnerability stops. Fire spells are less likely against Resist Fire and Protection From Fire. Damage is more likely while you are held, and spells that your mirror images do not fool are more likely while you have them. If your globe stops all its spells, it fights hand to hand.
 - **Allies.** Its harmful spells do not act on the creatures of its side, and its missiles fly past them. Fireball and Burning Hands still burn them.
-- **Distance.** A caster with spells backs away when you come nearer than 20 ft, walks to you when you are farther than 40 ft, and holds its place between. With no points left it walks up and fights hand to hand. Between two casts it strikes when you are in its reach. Mind flayers always walk at you; beholders float as before.
+- **Distance.** A caster with spells backs away when you come nearer than 20 ft, walks to you when you are farther than 40 ft, and holds its place between. With no points left it walks up and fights hand to hand. Between two casts it strikes when you are in its reach. It does not back away from you when you are in its reach, and when a wall stops its retreat or you keep up with it, it stands and fights, and steps in to strike when you are a few steps away. Mind flayers always walk at you; beholders float as before.
 - **Holds.** A hold that a creature casts on you lasts 10 seconds at most, and no creature holds you again until 12 seconds after a hold ends. Each attack on a held target hits with no roll.
-- **Protection From Evil** on a creature gives -2 to your attack rolls against it and +2 to its saves against your spells.
+- **Protection From Good.** The evil priestesses (and Thashasa and the avatar of Lolth) protect themselves with the reversed form of Protection From Evil. Against a character of good alignment (Lawful, Neutral or Chaotic Good) it gives -2 to your attack rolls against the caster and +2 to its saves against your spells and attacks. Against a neutral character it does nothing, as in AD&D 2nd edition. Dispel Magic ends it.
 - **Spiritual Hammer.** A priestess casts it once on herself, then throws the hammer at you between her casts, at most one throw each 3 seconds.
+- **Chill Touch.** A drow mage with you in its reach casts Chill Touch on itself. For its caster level plus 3 rounds, one touch that hits in each round chills: if you fail a save against spells you take 1d4 more damage and lose 1 point of Strength, which comes back after an hour of game time, or all of it when you rest.
 - **Mirror Image** on a creature shows as copies of it at its sides (four at most).
 - The dragon hatchlings keep the spells of the original game, and the dragon Tamaramagil fights in her own way ([[Encounters]], spoilers).
 
 | Caster | Caster level | Protections at the start of a fight | Spells |
 |---|---|---|---|
-| Drow mages | 1 to 9 | Shield, Mirror Image, Minor Globe of Invulnerability (from caster level 9) | Magic Missile, Burning Hands (when you are in its reach), Melf's Acid Arrows, Hold Person, Lightning Bolt (from caster level 9), Fireball (from caster level 9) |
-| Drow priestesses and priests, priest spirits | 1 to 9 | Protection From Evil, Prayer | Spiritual Hammer (on itself, then it throws the hammer), Hold Person, Magical Stone |
-| Drow high priestesses (the strongest priestesses) | 8 to 9 | Protection From Evil, Prayer | Spiritual Hammer (on itself, then it throws the hammer), Hold Person, Magical Stone, Flame Strike (from caster level 8) |
+| Drow mages | 1 to 9 | Shield, Mirror Image, Minor Globe of Invulnerability (from caster level 9) | Magic Missile, Burning Hands (when you are in its reach), Melf's Acid Arrows, Hold Person, Lightning Bolt (from caster level 9), Fireball (from caster level 9), Chill Touch |
+| Drow priestesses and priests, priest spirits | 1 to 9 | Protection From Good, Prayer | Spiritual Hammer (on itself, then it throws the hammer), Hold Person, Magical Stone |
+| Drow high priestesses (the strongest priestesses) | 8 to 9 | Protection From Good, Prayer | Spiritual Hammer (on itself, then it throws the hammer), Hold Person, Magical Stone, Flame Strike (from caster level 8) |
 | Liches | 12 | Stone Skin, Shield, Minor Globe of Invulnerability, Mirror Image | Fireball, Lightning Bolt, Hold Person, Magic Missile, Slow |
 | Archmages (the great wizards of the story) | 9 to 18 | Stone Skin, Shield, Minor Globe of Invulnerability, Mirror Image | Fireball, Lightning Bolt, Hold Person, Magic Missile, Melf's Acid Arrows, Slow |
 | Other mages (the kobold shaman, human mages, the Mage Spirit) | 1 to 6 | Shield, Mirror Image | Magic Missile, Burning Hands (when you are in its reach), Melf's Acid Arrows, Hold Person, Lightning Bolt |
 | Human clerics (then they fight hand to hand) | 1 to 9 | Bless | Hold Person, Cure Light Wounds (on itself below half of its hit points), Cure Serious Wounds (on itself below half of its hit points) |
 | Mind flayers (they walk at you and touch, 2d4) | 8 | none | Mind Blast (a power: no spell points, every 18 seconds), Hold Person |
 | Beholders (their eye rays as spells) | 8 to 12 | none | Slow, Fear, Hold Person, Magic Missile, Lightning Bolt |
-| A drow who is both a mage and a priestess | 7 | Shield, Mirror Image, Protection From Evil | Magic Missile, Melf's Acid Arrows, Hold Person, Spiritual Hammer (on itself, then it throws the hammer), Lightning Bolt, Cure Light Wounds (on itself below half of its hit points) |
-| An avatar of a goddess (she fights hand to hand) | 16 | Stone Skin, Minor Globe of Invulnerability, Protection From Evil | Hold Person, Flame Strike, Lightning Bolt, Slow |
+| A drow who is both a mage and a priestess | 7 | Shield, Mirror Image, Protection From Good | Magic Missile, Melf's Acid Arrows, Hold Person, Spiritual Hammer (on itself, then it throws the hammer), Lightning Bolt, Cure Light Wounds (on itself below half of its hit points) |
+| An avatar of a goddess (she fights hand to hand) | 16 | Stone Skin, Minor Globe of Invulnerability, Protection From Good | Hold Person, Flame Strike, Lightning Bolt, Slow |
 
 ### Spells that only creatures cast
 

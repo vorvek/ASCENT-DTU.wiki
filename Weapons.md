@@ -40,7 +40,7 @@
 | <img src="icons/icon-31.png" alt="Short Sword +1"> | Short Sword +1 | 1d6+1 | +1 | yes | 1.0 s | F/T/-/- | 1200 |  |
 | <img src="icons/icon-31.png" alt="Short Sword +2"> | Short Sword +2 | 1d6+2 | +2 | yes | 1.0 s | F/T/-/- | 2400 |  |
 | <img src="icons/icon-52.png" alt="Short Sword of Quickness"> | Short Sword of Quickness | 1d6+2 | +2 | yes | 0.5 s | F/T/-/- | 8000 | Attacks twice as fast while it is in the hand: a swing of 0.5 s. It is no Haste: you do not move faster, and with Haste the swing stays 0.5 s. The original 1.3 game gives it no power; ASCENT corrects this. |
-| <img src="icons/icon-18.png" alt="Sword of W&#x27;hin"> | Sword of W'hin | 5d50 | 0 | no | 1.0 s | F/-/-/- | 0 | Armor class -9 while in the hand. In the hand: Chill Touch, Resist Fire, Feather Fall, Free Action, Jump, Detect Magic, Haste, Improved Invisibility and Infravision with no end, and Find/Remove Traps and Climb Walls 95%. |
+| <img src="icons/icon-18.png" alt="Sword of W&#x27;hin"> | Sword of W'hin | 5d50 | 0 | no | 1.0 s | F/-/-/- | 0 | Armor class -9 while in the hand. In the hand: Chill Touch, Resist Fire, Feather Fall, Free Action, Jump, Detect Magic, Haste, Improved Invisibility and Infravision with no end, and Find/Remove Traps and Climb Walls 95%. It is in the game files but the player cannot get it: no level, shop, script or creature gives it. It is not the Flamesword of the story, which is a separate quest item. With 5d50 damage and these powers it is probably a test item of the developers, and the name may be a pun: the Sword of Win. |
 | <img src="icons/icon-36.png" alt="Warhammer"> | Warhammer | 1d4+1 | 0 | no | 1.5 s | F/-/-/C | 2 |  |
 | <img src="icons/icon-37.png" alt="Warhammer +1"> | Warhammer +1 | 1d4+2 | +1 | yes | 1.5 s | F/-/-/C | 1200 |  |
 
