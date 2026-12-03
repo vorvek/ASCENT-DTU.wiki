@@ -34,6 +34,9 @@ The Improvements menu (in the options of the main menu and of the game menu) has
 - The dragon Tamaramagil: the red dragon of the drow temple and her hatchlings ([[Encounters]]).
 - The phylactery of the lich: the wards of the lich Morik Stormhand are bound to an altar that you can break ([[Encounters]]).
 - Hidden curses: a cursed item does not show its curse until you use it ([[Scrolls]], the spoiler is in a fold).
+- Traps in scenery: Find/Remove Traps also finds the fire trap of the crate in the Yawning Portal ([[Classes]]).
+- The body of Asborn: the body lies at the crystal rose, and the text about his remains shows where you cannot miss it.
+- Invisibility rules: a hostile action ends Invisibility, and the Cloak of Invisibility makes you visible for one minute ([[Magic Items|Magic-Items]]).
 
 Some corrections of ASCENT that a player notices (all of them: [[Sources]]):
 
